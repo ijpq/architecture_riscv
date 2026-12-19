@@ -1,7 +1,7 @@
-diff --git a/a/lab/directed/transpose.c b/b/lab/directed/transpose.c
+diff --git a/lab/directed/transpose.c b/lab/directed/transpose.c
 index 0cfe644..e00d306 100644
---- a/a/lab/directed/transpose.c
-+++ b/b/lab/directed/transpose.c
+--- a/lab/directed/transpose.c
++++ b/lab/directed/transpose.c
 @@ -1,41 +1,48 @@
 -#include <assert.h>
  #include "dataset.h"

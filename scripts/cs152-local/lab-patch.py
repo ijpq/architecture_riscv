@@ -109,7 +109,7 @@ def save_lab(lab: str) -> None:
             old_file.write_bytes(base_bytes)
             new_file.write_bytes(curr_bytes)
             proc = subprocess.run(
-                ["git", "diff", "--no-index", "--binary", f"a/{rel}", f"b/{rel}"],
+                ["git", "diff", "--no-index", "--no-prefix", "--binary", f"a/{rel}", f"b/{rel}"],
                 cwd=tmp_path,
                 text=True,
                 stdout=subprocess.PIPE,

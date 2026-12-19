@@ -1,7 +1,7 @@
-diff --git a/a/generators/riscv-sodor/scripts/instructions.py b/b/generators/riscv-sodor/scripts/instructions.py
+diff --git a/generators/riscv-sodor/scripts/instructions.py b/generators/riscv-sodor/scripts/instructions.py
 index 879722a..5ddcf7f 100644
---- a/a/generators/riscv-sodor/scripts/instructions.py
-+++ b/b/generators/riscv-sodor/scripts/instructions.py
+--- a/generators/riscv-sodor/scripts/instructions.py
++++ b/generators/riscv-sodor/scripts/instructions.py
 @@ -905,7 +905,7 @@ RORI_RV32          = Opcode("b0110000??????????101?????0010011")
  # PAUSE              = Opcode("b00000001000000000000000000001111")
  
@@ -11,10 +11,10 @@ index 879722a..5ddcf7f 100644
  JAL_OPCODES = {JALR, JAL}
  BRJAL_OPCODES = BR_OPCODES | JAL_OPCODES
  LD_OPCODES = {LB, LH, LW, LD, LBU, LHU, LWU}
-diff --git a/a/generators/riscv-sodor/scripts/tracer.py b/b/generators/riscv-sodor/scripts/tracer.py
+diff --git a/generators/riscv-sodor/scripts/tracer.py b/generators/riscv-sodor/scripts/tracer.py
 index 2fdabcc..06b5145 100644
---- a/a/generators/riscv-sodor/scripts/tracer.py
-+++ b/b/generators/riscv-sodor/scripts/tracer.py
+--- a/generators/riscv-sodor/scripts/tracer.py
++++ b/generators/riscv-sodor/scripts/tracer.py
 @@ -31,6 +31,9 @@ n_brjmp_instructions = 0 # Total branch/jump instructions retired while collecti
  n_misc_instructions = 0  # All other instructions retired while collecting_stats == True
  n_bubbles = 0            # Total cycles where no instruction was committed while collecting_stats == True
@@ -83,10 +83,10 @@ index 2fdabcc..06b5145 100644
  print("  Non-zero Offset Load Count  :", n_non_zero_offset_load)
  print("  Non-zero Offset Store Count :", n_non_zero_offset_store)
  print("  % of Non-zero Offset Loads  : {:.2f} %".format(
-diff --git a/a/generators/riscv-sodor/test/custom-bmarks/mix.c b/b/generators/riscv-sodor/test/custom-bmarks/mix.c
+diff --git a/generators/riscv-sodor/test/custom-bmarks/mix.c b/generators/riscv-sodor/test/custom-bmarks/mix.c
 index 532a9b5..54a395e 100644
---- a/a/generators/riscv-sodor/test/custom-bmarks/mix.c
-+++ b/b/generators/riscv-sodor/test/custom-bmarks/mix.c
+--- a/generators/riscv-sodor/test/custom-bmarks/mix.c
++++ b/generators/riscv-sodor/test/custom-bmarks/mix.c
 @@ -1,5 +1,9 @@
  int main(void)
  {
