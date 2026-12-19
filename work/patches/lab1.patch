@@ -1,6 +1,8 @@
---- a/generators/riscv-sodor/scripts/instructions.py
-+++ b/generators/riscv-sodor/scripts/instructions.py
-@@ -905,7 +905,7 @@
+diff --git a/a/generators/riscv-sodor/scripts/instructions.py b/b/generators/riscv-sodor/scripts/instructions.py
+index 879722a..5ddcf7f 100644
+--- a/a/generators/riscv-sodor/scripts/instructions.py
++++ b/b/generators/riscv-sodor/scripts/instructions.py
+@@ -905,7 +905,7 @@ RORI_RV32          = Opcode("b0110000??????????101?????0010011")
  # PAUSE              = Opcode("b00000001000000000000000000001111")
  
  
@@ -9,9 +11,11 @@
  JAL_OPCODES = {JALR, JAL}
  BRJAL_OPCODES = BR_OPCODES | JAL_OPCODES
  LD_OPCODES = {LB, LH, LW, LD, LBU, LHU, LWU}
---- a/generators/riscv-sodor/scripts/tracer.py
-+++ b/generators/riscv-sodor/scripts/tracer.py
-@@ -31,6 +31,9 @@
+diff --git a/a/generators/riscv-sodor/scripts/tracer.py b/b/generators/riscv-sodor/scripts/tracer.py
+index 2fdabcc..06b5145 100644
+--- a/a/generators/riscv-sodor/scripts/tracer.py
++++ b/b/generators/riscv-sodor/scripts/tracer.py
+@@ -31,6 +31,9 @@ n_brjmp_instructions = 0 # Total branch/jump instructions retired while collecti
  n_misc_instructions = 0  # All other instructions retired while collecting_stats == True
  n_bubbles = 0            # Total cycles where no instruction was committed while collecting_stats == True
  n_cycles = 0             # Total cycles where collecting_stats == True
@@ -21,7 +25,7 @@
  
  # Use Regex to decode and read each line of the trace
  if args.ucode:
-@@ -128,8 +131,17 @@
+@@ -128,8 +131,17 @@ for line in args.file:
                  n_instructions += 1
                  if inst.opcode in BRJAL_OPCODES:
                      n_brjmp_instructions += 1
@@ -39,7 +43,7 @@
                  elif inst.opcode in ARITH_OPCODES:
                      n_arith_instructions += 1
                  else:
-@@ -174,7 +186,10 @@
+@@ -174,7 +186,10 @@ Bubbles      : {bubbles}
  Instruction Breakdown:
  % Arithmetic  : {arith:.3f} %
  % Ld/St       : {ldst:.3f} %
@@ -50,7 +54,7 @@
  % Misc.       : {misc:.3f} %
  % non_zero_Offset LD  : {non_zero_offset_load:.3f} %
  % non_zero_Offset_ST  : {non_zero_offset_store:.3f} %
-@@ -185,10 +200,13 @@
+@@ -185,10 +200,13 @@ Instruction Breakdown:
             bubbles=n_bubbles,
             arith=100 * n_arith_instructions / n_instructions,
             ldst=100 * n_ldst_instructions / n_instructions,
@@ -65,7 +69,7 @@
             ))
  
  # ✅ NEW block for absolute count and additional ratio info
-@@ -196,10 +214,12 @@
+@@ -196,10 +214,12 @@ print("Instruction Count Summary:")
  print("  Total Instructions          :", n_instructions)
  print("  Total LD/ST Instructions    :", n_ldst_instructions)
  print("  Total Arithmetic Instructions:", n_arith_instructions)
@@ -79,8 +83,10 @@
  print("  Non-zero Offset Load Count  :", n_non_zero_offset_load)
  print("  Non-zero Offset Store Count :", n_non_zero_offset_store)
  print("  % of Non-zero Offset Loads  : {:.2f} %".format(
---- a/generators/riscv-sodor/test/custom-bmarks/mix.c
-+++ b/generators/riscv-sodor/test/custom-bmarks/mix.c
+diff --git a/a/generators/riscv-sodor/test/custom-bmarks/mix.c b/b/generators/riscv-sodor/test/custom-bmarks/mix.c
+index 532a9b5..54a395e 100644
+--- a/a/generators/riscv-sodor/test/custom-bmarks/mix.c
++++ b/b/generators/riscv-sodor/test/custom-bmarks/mix.c
 @@ -1,5 +1,9 @@
  int main(void)
  {
@@ -92,3 +98,4 @@
      return 0;
 -}
 +}
+\ No newline at end of file

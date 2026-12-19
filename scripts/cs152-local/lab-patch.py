@@ -6,12 +6,12 @@ course/sources/<lab>.tar.gz so compatibility fixes bundled in the archive are
 excluded and no duplicate source files need to live in the main repository.
 """
 import argparse
-import difflib
 import os
 from pathlib import Path
 import subprocess
 import sys
 import tarfile
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
 BUNDLES = ROOT / "course/sources"
@@ -93,27 +93,33 @@ def save_lab(lab: str) -> None:
     baselines = read_baseline_files(lab, candidates)
     chunks = []
     changed = []
-    for rel in candidates:
-        if rel not in baselines:
-            continue
-        base_bytes = baselines[rel]
-        curr_bytes = (lab_root / rel).read_bytes()
-        if base_bytes == curr_bytes:
-            continue
-        base_lines = base_bytes.decode("utf-8").splitlines(keepends=True)
-        curr_lines = curr_bytes.decode("utf-8").splitlines(keepends=True)
-        diff = list(
-            difflib.unified_diff(
-                base_lines,
-                curr_lines,
-                fromfile="a/" + rel,
-                tofile="b/" + rel,
-                n=3,
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_path = Path(tmp)
+        for rel in candidates:
+            if rel not in baselines:
+                continue
+            base_bytes = baselines[rel]
+            curr_bytes = (lab_root / rel).read_bytes()
+            if base_bytes == curr_bytes:
+                continue
+            old_file = tmp_path / "a" / rel
+            new_file = tmp_path / "b" / rel
+            old_file.parent.mkdir(parents=True, exist_ok=True)
+            new_file.parent.mkdir(parents=True, exist_ok=True)
+            old_file.write_bytes(base_bytes)
+            new_file.write_bytes(curr_bytes)
+            proc = subprocess.run(
+                ["git", "diff", "--no-index", "--binary", f"a/{rel}", f"b/{rel}"],
+                cwd=tmp_path,
+                text=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
             )
-        )
-        if diff:
-            chunks.append("".join(diff))
-            changed.append(rel)
+            if proc.returncode not in (0, 1):
+                raise RuntimeError(f"git diff failed for {rel}: {proc.stderr}")
+            if proc.stdout:
+                chunks.append(proc.stdout)
+                changed.append(rel)
     if not chunks:
         if patch_file.exists():
             patch_file.unlink()
