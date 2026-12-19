@@ -1,0 +1,5 @@
+Microseconds for one run through Dhrystone: 845
+Dhrystones per Second:                      1183
+mcycle = 422546
+minstret = 213530
+[UART] UART0 is here (stdin/stdout).

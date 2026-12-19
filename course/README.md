@@ -2,7 +2,7 @@
 
 这份学习分支以 **UC Berkeley CS152 Spring 2023** 为主，整理原讲义、五份作业、五个实验、讨论题和试卷，并提供中文导读及经过本机验收的实验路线。它是自学整理版，不是 Berkeley 官方发布或当前学期课程。
 
-日常先看 **[个人学习进度](../PROGRESS.md)** 和 [本轮学习笔记](../notes/CS152.md)；这里是课程资料入口。GitHub 固定打开主仓库 `architecture_riscv` 的 `main`，其他仓库的用途见 [仓库导航](../docs/REPOSITORIES.md)。
+日常先看 **[个人学习进度](../PROGRESS.md)** 和 [本轮学习笔记](https://app.notion.com/p/4056a691a12d814ebc07c97c6ff28576)；这里是课程资料入口。GitHub 固定打开主仓库 `architecture_riscv` 的 `main`，其他仓库的用途见 [仓库导航](../docs/REPOSITORIES.md)。
 
 ## 从哪里开始
 

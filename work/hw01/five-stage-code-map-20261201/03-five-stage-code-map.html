@@ -1,0 +1,670 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0}@page{size:3100px 1720px;margin:0}</style><svg xmlns="http://www.w3.org/2000/svg" width="3100" height="1720" viewBox="0 0 3100 1720">
+<defs>
+<marker id="arr-222222" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222222"/></marker>
+<marker id="arr-1b8a3a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#1b8a3a"/></marker>
+<marker id="arr-e07000" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#e07000"/></marker>
+<marker id="arr-1f5fbf" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#1f5fbf"/></marker>
+<marker id="arr-b33333" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#b33333"/></marker>
+</defs>
+<rect width="3100" height="1720" fill="white"/>
+<rect x="15" y="52" width="587" height="1038" fill="#f6f8fb" stroke="#e2e6ee"/>
+<text x="268.5" y="78" font-size="16" text-anchor="middle" fill="#666" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">IF</text>
+<rect x="293.5" y="65" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="297.5" y="78" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:121-205</text>
+<rect x="746" y="52" width="646" height="1038" fill="#f6f8fb" stroke="#e2e6ee"/>
+<text x="1029.0" y="78" font-size="16" text-anchor="middle" fill="#666" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">DEC</text>
+<rect x="1054.0" y="65" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1058.0" y="78" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:209-353</text>
+<rect x="1536" y="52" width="506" height="1038" fill="#f6f8fb" stroke="#e2e6ee"/>
+<text x="1749.0" y="78" font-size="16" text-anchor="middle" fill="#666" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">EXE</text>
+<rect x="1774.0" y="65" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1778.0" y="78" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:355-421</text>
+<rect x="2186" y="52" width="426" height="1038" fill="#f6f8fb" stroke="#e2e6ee"/>
+<text x="2359.0" y="78" font-size="16" text-anchor="middle" fill="#666" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">MEM</text>
+<rect x="2384.0" y="65" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2388.0" y="78" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:423-478</text>
+<rect x="2756" y="52" width="329" height="1038" fill="#f6f8fb" stroke="#e2e6ee"/>
+<text x="2880.5" y="78" font-size="16" text-anchor="middle" fill="#666" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">WB</text>
+<rect x="2905.5" y="65" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2909.5" y="78" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:481-494</text>
+<text x="15" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">图 3（2026-12-01）｜Sodor rv32_5stage 代码对照图：线上写变量名，方框旁写行号</text>
+<text x="980" y="34" font-size="13" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">d:N = rv32_5stage/dpath.scala 第 N 行   c:N = rv32_5stage/cpath.scala 第 N 行   画的是 USE_FULL_BYPASSING = true 的分支（d:268-290）</text>
+<polygon points="110,200 140,220 140,360 110,380" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<text x="113" y="229" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">EXC</text>
+<text x="113" y="269" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">JALR</text>
+<text x="113" y="309" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">BRJ</text>
+<text x="113" y="354" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">PC_4</text>
+<rect x="27" y="389" width="73.1" height="16" fill="white"/>
+<text x="30" y="400" font-size="11" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">if_pc_next</text>
+<rect x="30" y="406" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="34" y="419" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:163-166</text>
+<text x="30" y="440" font-size="9" text-anchor="start" fill="#666" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">fence.i 改写</text>
+<rect x="30" y="447" width="57.41000000000001" height="16" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="34" y="459" font-size="9" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:170-173</text>
+<polyline points="140,290 190,290" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="140,290 190,290" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="190" y="270" width="70" height="40" fill="#dbe8fb" stroke="#2b5aa8" stroke-width="1.5" rx="3"/>
+<text x="225" y="295" font-size="14" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">PC</text>
+<rect x="191.805" y="251" width="66.39" height="16" fill="white"/>
+<text x="225" y="262" font-size="11" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">if_reg_pc</text>
+<rect x="181.35" y="318" width="87.3" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="185.35" y="331" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:68, 156-159</text>
+<rect x="310" y="236" width="125" height="112" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="317" y="255" font-size="13" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.imem</text>
+<text x="316" y="276" font-size="10" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">req.bits.addr</text>
+<text x="316" y="290" font-size="10" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace"> := if_reg_pc</text>
+<rect x="316" y="300" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="320" y="313" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:176-179</text>
+<text x="316" y="336" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">resp → if_buffer_in</text>
+<polyline points="260,290 310,290" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="260,290 310,290" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="455" y="250" width="105" height="170" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="462" y="270" font-size="9" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">if_buffer_out</text>
+<text x="462" y="284" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">Queue(1, flow)</text>
+<rect x="462" y="291" width="57.41000000000001" height="16" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="466" y="303" font-size="9" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:127-134</text>
+<text x="462" y="342" font-size="9" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">if_pc_buffer_out</text>
+<rect x="462" y="349" width="57.41000000000001" height="16" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="466" y="361" font-size="9" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:136-142</text>
+<text x="462" y="404" font-size="8" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">ready = !dec_stall</text>
+<text x="462" y="414" font-size="8" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">  &amp;&amp; !full_stall</text>
+<polyline points="435,310 455,310" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="435,310 455,310" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="282,290 282,380 455,380" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="282,290 282,380 455,380" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polygon points="574,285 590,295 590,335 574,345" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<polyline points="560,310 574,310" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="560,310 574,310" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="566,470 566,330 574,330" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="566,470 566,330 574,330" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<text x="566" y="484" font-size="9" text-anchor="middle" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">BUBBLE</text>
+<text x="582" y="278" font-size="9" text-anchor="middle" fill="#b33333" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">kill?</text>
+<polyline points="590,310 612,310" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="590,310 612,310" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="560,392 594,392 594,870 612,870" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="560,392 594,392 594,870 612,870" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="560,410 586,410 586,1010 612,1010" fill="none" stroke="white" stroke-width="7.1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="560,410 586,410 586,1010 612,1010" fill="none" stroke="#222222" stroke-width="1.1" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<text x="300" y="560" font-size="9" text-anchor="start" fill="#b33333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">kill? = io.ctl.if_kill || if_reg_killed</text>
+<text x="300" y="573" font-size="9" text-anchor="start" fill="#b33333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">→ dec_reg_inst := BUBBLE  d:188-192</text>
+<text x="300" y="586" font-size="9" text-anchor="start" fill="#b33333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">if_reg_killed  d:144-153</text>
+<polyline points="282,380 282,450 245,450" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="282,380 282,450 245,450" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="185" y="430" width="60" height="40" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="215" y="456" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">+4</text>
+<polyline points="185,450 98,450 98,350 110,350" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="185,450 98,450 98,350 110,350" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="182" y="482" width="73.10000000000001" height="15" fill="white"/>
+<text x="185" y="492" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">if_pc_plus4</text>
+<rect x="185" y="498" width="38.5" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="189" y="511" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:161</text>
+<text x="40" y="640" font-size="11" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">读法：每一级代码段的末尾，</text>
+<text x="40" y="656" font-size="11" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">给它右边那根流水线寄存器赋值。</text>
+<text x="40" y="672" font-size="11" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">IF 段 d:181-205 写 dec_reg_*。</text>
+<rect x="612" y="262" width="124" height="778" fill="#dbe8fb" stroke="#2b5aa8" stroke-width="2"/>
+<polygon points="666.0,1040 674.0,1028 682.0,1040" fill="none" stroke="#2b5aa8" stroke-width="1.4"/>
+<rect x="613.88" y="242" width="120.24" height="17" fill="white"/>
+<text x="674.0" y="254" font-size="12" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">IF/DEC  dec_reg_*</text>
+<line x1="612" y1="310" x2="736" y2="310" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="674.0" y="305" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_reg_inst</text>
+<line x1="612" y1="870" x2="736" y2="870" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="674.0" y="865" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_reg_pc</text>
+<line x1="612" y1="1010" x2="736" y2="1010" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="674.0" y="1005" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_reg_valid</text>
+<rect x="621.2" y="1046" width="105.59999999999998" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="625.2" y="1059" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:71-73, 181-205</text>
+<text x="674.0" y="1074" font-size="10" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">dec_stall 或 full_stall：保持</text>
+<text x="674.0" y="1088" font-size="10" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">pipeline_kill / if_kill：BUBBLE</text>
+<polyline points="736,310 762,310 762,1120" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="736,310 762,310 762,1120" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="800" y="320" width="180" height="120" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="807" y="339" font-size="13" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">regfile 读口</text>
+<rect x="880" y="327" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="884" y="340" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:216-220</text>
+<polyline points="762,360 800,360" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="762,360 800,360" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="762,420 800,420" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="762,420 800,420" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<text x="806" y="365" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_rs1_addr</text>
+<text x="806" y="425" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_rs2_addr</text>
+<text x="806" y="380" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">= inst(19,15)  d:210</text>
+<text x="806" y="404" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">= inst(24,20)  d:211</text>
+<rect x="800" y="446" width="123.89999999999996" height="17" rx="3" fill="white" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="804" y="459" font-size="10" fill="#8a5a00" font-weight="bold" font-family="DejaVu Sans Mono, monospace">regfile.scala:47-48</text>
+<rect x="800" y="480" width="180" height="215" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="807" y="499" font-size="13" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">立即数</text>
+<rect x="860" y="487" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="864" y="500" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:233-246</text>
+<polyline points="762,520 800,520" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="762,520 800,520" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<text x="974" y="524" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">imm_z</text>
+<text x="974" y="559" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">imm_itype_sext</text>
+<text x="974" y="589" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">imm_stype_sext</text>
+<text x="974" y="619" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">imm_sbtype_sext</text>
+<text x="974" y="649" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">imm_utype_sext</text>
+<text x="974" y="679" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">imm_ujtype_sext</text>
+<polygon points="1020,395 1054,415 1054,685 1020,705" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<text x="1023" y="434" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">RS2</text>
+<text x="1023" y="559" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">I</text>
+<text x="1023" y="589" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">S</text>
+<text x="1023" y="619" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">SB</text>
+<text x="1023" y="649" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">U</text>
+<text x="1023" y="679" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">UJ</text>
+<polyline points="980,430 1020,430" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,430 1020,430" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="980,555 1020,555" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,555 1020,555" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="980,585 1020,585" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,585 1020,585" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="980,615 1020,615" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,615 1020,615" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="980,645 1020,645" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,645 1020,645" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="980,675 1020,675" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,675 1020,675" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1000.45" y="762" width="73.10000000000001" height="15" fill="white"/>
+<text x="1037" y="772" font-size="10" text-anchor="middle" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_alu_op2</text>
+<rect x="1005.55" y="778" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1009.55" y="791" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:249-256</text>
+<rect x="995.57" y="799" width="82.86" height="14" fill="white"/>
+<text x="1037" y="808" font-size="9" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.ctl.op2_sel</text>
+<text x="974" y="356" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">rf_rs1_data</text>
+<text x="974" y="426" font-size="10" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">rf_rs2_data</text>
+<polyline points="980,360 1110,360 1110,413 1220,413" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,360 1110,360 1110,413 1220,413" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="980,520 1000,520 1000,288 1220,288" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="980,520 1000,520 1000,288 1220,288" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="736,870 1402,870" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="736,870 1402,870" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1085,870 1085,313 1220,313" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1085,870 1085,313 1220,313" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1054,550.0 1095,550.0 1095,575 1220,575" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1054,550.0 1095,550.0 1095,575 1220,575" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="995,430 995,745 1220,745" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="995,430 995,745 1220,745" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1140,188 1140,670" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1140,188 1140,670" fill="none" stroke="#e07000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="1158,206 1158,695" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1158,206 1158,695" fill="none" stroke="#e07000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="1176,224 1176,720" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1176,224 1176,720" fill="none" stroke="#e07000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="1140,338 1220,338" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1140,338 1220,338" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1140,500 1220,500" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1140,500 1220,500" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1140,670 1220,670" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1140,670 1220,670" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1158,363 1220,363" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1158,363 1220,363" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1158,525 1220,525" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1158,525 1220,525" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1158,695 1220,695" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1158,695 1220,695" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1176,388 1220,388" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1176,388 1220,388" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1176,550 1220,550" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1176,550 1220,550" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polyline points="1176,720 1220,720" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1176,720 1220,720" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<polygon points="1220,270 1254,290 1254,430 1220,450" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<text x="1223" y="292" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">IMZ</text>
+<text x="1223" y="317" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">PC</text>
+<text x="1223" y="342" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">EX</text>
+<text x="1223" y="367" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">MEM</text>
+<text x="1223" y="392" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">WB</text>
+<text x="1223" y="417" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">rs1</text>
+<polygon points="1220,480 1254,500 1254,600 1220,620" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<text x="1223" y="504" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">EX</text>
+<text x="1223" y="529" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">MEM</text>
+<text x="1223" y="554" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">WB</text>
+<text x="1223" y="579" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">op2</text>
+<polygon points="1220,650 1254,670 1254,750 1220,770" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<text x="1223" y="674" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">EX</text>
+<text x="1223" y="699" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">MEM</text>
+<text x="1223" y="724" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">WB</text>
+<text x="1223" y="749" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">rs2</text>
+<polyline points="1254,360 1402,360" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1254,360 1402,360" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1254,550 1402,550" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1254,550 1402,550" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1254,710 1402,710" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1254,710 1402,710" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1259" y="370" width="79.2" height="15" fill="white"/>
+<text x="1262" y="380" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_op1_data</text>
+<rect x="1262" y="386" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1266" y="399" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:271-277</text>
+<rect x="1259" y="560" width="79.2" height="15" fill="white"/>
+<text x="1262" y="570" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_op2_data</text>
+<rect x="1262" y="576" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1266" y="589" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:279-283</text>
+<rect x="1259" y="720" width="79.2" height="15" fill="white"/>
+<text x="1262" y="730" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_rs2_data</text>
+<rect x="1262" y="736" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1266" y="749" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:285-289</text>
+<rect x="1259" y="405" width="82.86" height="14" fill="white"/>
+<text x="1262" y="414" font-size="9" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.ctl.op1_sel</text>
+<text x="1262" y="604" font-size="8" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">op2_sel===OP2_RS2</text>
+<text x="1262" y="615" font-size="9" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">才取旁路</text>
+<text x="1262" y="764" font-size="9" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">不查 op2_sel</text>
+<polyline points="762,905 1300,905" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="762,905 1300,905" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="772" y="889" width="146.29999999999995" height="15" fill="white"/>
+<text x="775" y="899" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_wbaddr = inst(11,7)</text>
+<rect x="950" y="888" width="38.5" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="954" y="901" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:212</text>
+<polyline points="762,940 1300,940" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="762,940 1300,940" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="772" y="924" width="79.2" height="15" fill="white"/>
+<text x="775" y="934" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">dec_reg_inst</text>
+<polyline points="1250,1120 1250,975 1300,975" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1250,1120 1250,975 1300,975" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<rect x="1191.2" y="987" width="54.800000000000004" height="15" fill="white"/>
+<text x="1243" y="997" font-size="10" text-anchor="end" fill="#1b8a3a" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.ctl.*</text>
+<polyline points="736,1010 1300,1010" fill="none" stroke="white" stroke-width="7.1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="736,1010 1300,1010" fill="none" stroke="#222222" stroke-width="1.1" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1300" y="885" width="46" height="140" fill="#fff3f3" stroke="#b33333" stroke-width="1.5" rx="3"/>
+<text x="1323" y="945" font-size="10" text-anchor="middle" fill="#b33333" font-weight="bold" font-family="DejaVu Sans Mono, monospace">bubble</text>
+<text x="1323" y="962" font-size="13" text-anchor="middle" fill="#b33333" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">?</text>
+<polyline points="1346,905 1402,905" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1346,905 1402,905" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1346,940 1402,940" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1346,940 1402,940" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1346,975 1402,975" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1346,975 1402,975" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<polyline points="1346,1010 1402,1010" fill="none" stroke="white" stroke-width="7.1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1346,1010 1402,1010" fill="none" stroke="#222222" stroke-width="1.1" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<text x="775" y="1062" font-size="9" text-anchor="start" fill="#b33333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">清零: (dec_stall &amp;&amp; !full_stall) || pipeline_kill  d:303-315</text>
+<text x="775" y="1076" font-size="9" text-anchor="start" fill="#b33333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">清零: dec_kill  d:329-339      照拷 pc/op1/op2/rs2  d:319-327</text>
+<rect x="765" y="1078" width="97.49999999999999" height="15" fill="white"/>
+<text x="768" y="1088" font-size="10" text-anchor="start" fill="#1b8a3a" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.dat.dec_inst</text>
+<rect x="768" y="1094" width="38.5" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="772" y="1107" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:503</text>
+<rect x="1402" y="262" width="124" height="778" fill="#dbe8fb" stroke="#2b5aa8" stroke-width="2"/>
+<polygon points="1456.0,1040 1464.0,1028 1472.0,1040" fill="none" stroke="#2b5aa8" stroke-width="1.4"/>
+<rect x="1400.52" y="242" width="126.96" height="17" fill="white"/>
+<text x="1464.0" y="254" font-size="12" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">DEC/EXE  exe_reg_*</text>
+<line x1="1402" y1="360" x2="1526" y2="360" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="355" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_op1_data</text>
+<line x1="1402" y1="550" x2="1526" y2="550" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="545" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_op2_data</text>
+<line x1="1402" y1="710" x2="1526" y2="710" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="705" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_rs2_data</text>
+<line x1="1402" y1="870" x2="1526" y2="870" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="865" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_pc</text>
+<line x1="1402" y1="905" x2="1526" y2="905" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="900" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_wbaddr</text>
+<line x1="1402" y1="940" x2="1526" y2="940" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="935" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_inst</text>
+<line x1="1402" y1="975" x2="1526" y2="975" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="970" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_ctrl_*</text>
+<line x1="1402" y1="1010" x2="1526" y2="1010" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="1464.0" y="1005" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_reg_valid</text>
+<rect x="1411.2" y="1046" width="105.59999999999998" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1415.2" y="1059" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:75-93, 303-353</text>
+<text x="1464.0" y="1074" font-size="10" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">full_stall：保持</text>
+<text x="1464.0" y="1088" font-size="10" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">dec_stall / kill：送 bubble</text>
+<polygon points="1610,290 1700,360 1700,520 1610,590 1610,465 1630,445 1610,425" fill="#f3f3f3" stroke="#333" stroke-width="1.8"/>
+<text x="1662" y="450" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">ALU</text>
+<polyline points="1526,360 1610,360" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,360 1610,360" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1526,550 1610,550" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,550 1610,550" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1595" y="257" width="170.70000000000002" height="14" fill="white"/>
+<text x="1598" y="266" font-size="9" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">alu_fun = exe_reg_ctrl_alu_fun</text>
+<text x="1598" y="280" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">exe_alu_op1/op2  d:357-358</text>
+<polyline points="1700,440 1945,440" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1700,440 1945,440" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1705" y="423" width="73.10000000000001" height="15" fill="white"/>
+<text x="1708" y="433" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_alu_out</text>
+<rect x="1708" y="404" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1712" y="417" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:365-378</text>
+<polyline points="1905,440 1905,188 1140,188" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1905,440 1905,188 1140,188" fill="none" stroke="#e07000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="1700,492 1725,492" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1700,492 1725,492" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1699" y="515" width="115.79999999999997" height="14" fill="white"/>
+<text x="1702" y="524" font-size="9" text-anchor="start" fill="#222222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">exe_adder_out  d:362</text>
+<rect x="1725" y="477" width="48" height="30" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="1749" y="497" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">&amp;~1</text>
+<polyline points="1773,492 1845,492 1845,122 75,122 75,265 110,265" fill="none" stroke="white" stroke-width="8.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1773,492 1845,492 1845,122 75,122 75,265 110,265" fill="none" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#arr-1f5fbf)" stroke-linejoin="round"/>
+<polyline points="1580,550 1580,615 1760,615" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1580,550 1580,615 1760,615" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1730,870 1730,642 1760,642" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1730,870 1730,642 1760,642" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1760" y="600" width="45" height="58" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="1782" y="636" font-size="18" text-anchor="middle" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">+</text>
+<polyline points="1805,628 1825,628 1825,140 90,140 90,305 110,305" fill="none" stroke="white" stroke-width="8.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1805,628 1825,628 1825,140 90,140 90,305 110,305" fill="none" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#arr-1f5fbf)" stroke-linejoin="round"/>
+<rect x="1742" y="667" width="93.83999999999999" height="14" fill="white"/>
+<text x="1745" y="676" font-size="9" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_brjmp_target</text>
+<rect x="1745" y="681" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1749" y="694" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:381-382</text>
+<polyline points="1545,360 1545,770 1600,770" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1545,360 1545,770 1600,770" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1560,710 1560,795 1600,795" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1560,710 1560,795 1600,795" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1600" y="752" width="112" height="60" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="1606" y="770" font-size="9" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.dat.exe_br_*</text>
+<text x="1606" y="784" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">op1 vs rs2</text>
+<rect x="1606" y="794" width="57.41000000000001" height="16" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1610" y="806" font-size="9" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:504-506</text>
+<polyline points="1656,812 1656,1120" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1656,812 1656,1120" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<text x="1662" y="845" font-size="9" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">eq/lt/ltu</text>
+<polyline points="1690,975 1690,1120" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1690,975 1690,1120" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<rect x="1693" y="1053" width="104.81999999999998" height="14" fill="white"/>
+<text x="1696" y="1062" font-size="9" text-anchor="start" fill="#1b8a3a" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.dat.exe_br_type</text>
+<rect x="1696" y="1067" width="35.45" height="16" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1700" y="1079" font-size="9" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:507</text>
+<polyline points="1880,870 1880,830" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1880,870 1880,830" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1860" y="795" width="40" height="35" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="1880" y="818" font-size="12" text-anchor="middle" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">+4</text>
+<polyline points="1880,795 1880,500 1945,500" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1880,795 1880,500 1945,500" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="1806.12" y="751" width="71.88000000000001" height="14" fill="white"/>
+<text x="1875" y="760" font-size="9" text-anchor="end" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_pc_plus4</text>
+<rect x="1839.55" y="765" width="35.45" height="16" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1843.55" y="777" font-size="9" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:392</text>
+<polygon points="1945,420 1971,434 1971,506 1945,520" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<text x="1948" y="444" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">ALU</text>
+<text x="1948" y="504" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">PC4</text>
+<text x="1958" y="540" font-size="8" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">wb_sel==WB_PC4</text>
+<rect x="1940.275" y="545" width="35.45" height="16" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1944.275" y="557" font-size="9" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:407</text>
+<polyline points="1971,470 2052,470" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1971,470 2052,470" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1526,710 2052,710" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,710 2052,710" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1526,870 2052,870" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,870 2052,870" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1526,905 2052,905" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,905 2052,905" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1526,940 2052,940" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,940 2052,940" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="1526,975 2052,975" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,975 2052,975" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<polyline points="1526,1010 2052,1010" fill="none" stroke="white" stroke-width="7.1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1526,1010 2052,1010" fill="none" stroke="#222222" stroke-width="1.1" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="2052" y="262" width="124" height="778" fill="#dbe8fb" stroke="#2b5aa8" stroke-width="2"/>
+<polygon points="2106.0,1040 2114.0,1028 2122.0,1040" fill="none" stroke="#2b5aa8" stroke-width="1.4"/>
+<rect x="2050.52" y="242" width="126.96" height="17" fill="white"/>
+<text x="2114.0" y="254" font-size="12" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">EXE/MEM  mem_reg_*</text>
+<line x1="2052" y1="470" x2="2176" y2="470" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2114.0" y="465" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_reg_alu_out</text>
+<line x1="2052" y1="710" x2="2176" y2="710" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2114.0" y="705" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_reg_rs2_data</text>
+<line x1="2052" y1="870" x2="2176" y2="870" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2114.0" y="865" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_reg_pc</text>
+<line x1="2052" y1="905" x2="2176" y2="905" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2114.0" y="900" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_reg_wbaddr</text>
+<line x1="2052" y1="940" x2="2176" y2="940" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2114.0" y="935" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_reg_inst</text>
+<line x1="2052" y1="975" x2="2176" y2="975" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2114.0" y="970" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_reg_ctrl_*</text>
+<line x1="2052" y1="1010" x2="2176" y2="1010" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2114.0" y="1005" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_reg_valid</text>
+<rect x="2058.15" y="1046" width="111.69999999999997" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2062.15" y="1059" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:96-111, 394-421</text>
+<text x="2114.0" y="1074" font-size="10" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">full_stall：保持</text>
+<text x="2114.0" y="1088" font-size="10" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">pipeline_kill：清控制位</text>
+<rect x="2245" y="420" width="150" height="150" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="2252" y="439" font-size="13" text-anchor="start" fill="#222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.dmem</text>
+<rect x="2320" y="427" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2324" y="440" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:512-516</text>
+<text x="2251" y="474" font-size="9" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">req.bits.addr</text>
+<text x="2251" y="544" font-size="9" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">req.bits.data</text>
+<text x="2389" y="500" font-size="9" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">resp.bits.data</text>
+<text x="2251" y="562" font-size="8" text-anchor="start" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">req.valid = mem_val</text>
+<rect x="2245" y="578" width="166.09999999999997" height="17" rx="3" fill="white" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="2249" y="591" font-size="10" fill="#8a5a00" font-weight="bold" font-family="DejaVu Sans Mono, monospace">memory.scala:193-195 写使能</text>
+<polyline points="2176,470 2245,470" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2176,470 2245,470" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2205,470 2205,400 2470,400" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2205,470 2205,400 2470,400" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2205,470 2205,655 2245,655" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2205,470 2205,655 2245,655" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2176,710 2220,710 2220,540 2245,540" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2176,710 2220,710 2220,540 2245,540" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2395,496 2470,496" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2395,496 2470,496" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="2245" y="620" width="150" height="150" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="2252" y="639" font-size="13" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">csr (CSRFile)</text>
+<rect x="2251" y="688" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2255" y="701" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:427-437</text>
+<text x="2251" y="659" font-size="9" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">rw.wdata</text>
+<text x="2389" y="674" font-size="9" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">rw.rdata</text>
+<text x="2389" y="714" font-size="9" text-anchor="end" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">evec</text>
+<text x="2271" y="762" font-size="9" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">pc</text>
+<text x="2320" y="762" font-size="9" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">inst</text>
+<text x="2369" y="762" font-size="9" text-anchor="middle" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">cmd</text>
+<polyline points="2176,870 2271,870 2271,770" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2176,870 2271,870 2271,770" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2176,940 2320,940 2320,770" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2176,940 2320,940 2320,770" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2369,975 2369,770" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2369,975 2369,770" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<polyline points="2395,670 2430,670 2430,548 2470,548" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2395,670 2430,670 2430,548 2470,548" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2395,710 2445,710 2445,104 60,104 60,225 110,225" fill="none" stroke="white" stroke-width="8.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2395,710 2445,710 2445,104 60,104 60,225 110,225" fill="none" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#arr-1f5fbf)" stroke-linejoin="round"/>
+<polygon points="2470,380 2498,400 2498,540 2470,560" fill="#f3f3f3" stroke="#333" stroke-width="1.6"/>
+<text x="2473" y="404" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">ALU</text>
+<text x="2473" y="500" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">MEM</text>
+<text x="2473" y="552" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">CSR</text>
+<rect x="2428.845" y="363" width="110.30999999999997" height="14" fill="white"/>
+<text x="2484" y="372" font-size="9" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="DejaVu Sans Mono, monospace">mem_reg_ctrl_wb_sel</text>
+<polyline points="2498,470 2622,470" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2498,470 2622,470" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<rect x="2501" y="453" width="67.0" height="15" fill="white"/>
+<text x="2504" y="463" font-size="10" text-anchor="start" fill="#222222" font-weight="bold" font-family="DejaVu Sans Mono, monospace">mem_wbdata</text>
+<rect x="2504" y="480" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2508" y="493" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:472-477</text>
+<polyline points="2590,470 2590,206 1158,206" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2590,470 2590,206 1158,206" fill="none" stroke="#e07000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="2176,905 2622,905" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2176,905 2622,905" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2176,975 2622,975" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2176,975 2622,975" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<polyline points="2176,1010 2622,1010" fill="none" stroke="white" stroke-width="7.1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2176,1010 2622,1010" fill="none" stroke="#222222" stroke-width="1.1" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<text x="2385" y="820" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">csr.io.rw.wdata := mem_reg_alu_out  d:431</text>
+<text x="2385" y="834" font-size="9" text-anchor="start" fill="#1f5fbf" font-weight="normal" font-family="DejaVu Sans Mono, monospace">exception_target := csr.io.evec  d:437</text>
+<text x="2385" y="848" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">csr.io.retire := wb_reg_valid  d:434</text>
+<rect x="2622" y="262" width="124" height="778" fill="#dbe8fb" stroke="#2b5aa8" stroke-width="2"/>
+<polygon points="2676.0,1040 2684.0,1028 2692.0,1040" fill="none" stroke="#2b5aa8" stroke-width="1.4"/>
+<rect x="2627.24" y="242" width="113.52" height="17" fill="white"/>
+<text x="2684.0" y="254" font-size="12" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">MEM/WB  wb_reg_*</text>
+<line x1="2622" y1="470" x2="2746" y2="470" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2684.0" y="465" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">wb_reg_wbdata</text>
+<line x1="2622" y1="905" x2="2746" y2="905" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2684.0" y="900" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">wb_reg_wbaddr</text>
+<line x1="2622" y1="975" x2="2746" y2="975" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2684.0" y="970" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">wb_reg_ctrl_rf_wen</text>
+<line x1="2622" y1="1010" x2="2746" y2="1010" stroke="#2b5aa8" stroke-width="0.6" stroke-dasharray="2,3"/>
+<text x="2684.0" y="1005" font-size="10" text-anchor="middle" fill="#2b5aa8" font-weight="bold" font-family="DejaVu Sans Mono, monospace">wb_reg_valid</text>
+<rect x="2625.1" y="1046" width="117.79999999999997" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2629.1" y="1059" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:114-117, 483-494</text>
+<text x="2684.0" y="1074" font-size="10" text-anchor="middle" fill="#1b8a3a" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">full_stall：valid、rf_wen 清 0</text>
+<rect x="2810" y="420" width="250" height="150" fill="white" stroke="#333" stroke-width="1.5" rx="3"/>
+<text x="2817" y="439" font-size="13" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">regfile 写口</text>
+<rect x="2925" y="427" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="2929" y="440" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:221-223</text>
+<text x="2816" y="474" font-size="9" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.wdata := wb_reg_wbdata</text>
+<text x="2816" y="514" font-size="9" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.waddr := wb_reg_wbaddr</text>
+<text x="2816" y="544" font-size="9" text-anchor="start" fill="#222" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.wen   := wb_reg_ctrl_rf_wen</text>
+<rect x="2810" y="580" width="123.89999999999996" height="17" rx="3" fill="white" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="2814" y="593" font-size="10" fill="#8a5a00" font-weight="bold" font-family="DejaVu Sans Mono, monospace">regfile.scala:37-40</text>
+<text x="2810" y="612" font-size="10" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">拍尾上升沿写入，x0 不写；与 DEC 读口是同一个 regfile</text>
+<polyline points="2746,470 2810,470" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2746,470 2810,470" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2780,470 2780,224 1176,224" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2780,470 2780,224 1176,224" fill="none" stroke="#e07000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="2746,905 2790,905 2790,510 2810,510" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2746,905 2790,905 2790,510 2810,510" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<polyline points="2746,975 2800,975 2800,540 2810,540" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="2746,975 2800,975 2800,540 2810,540" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<rect x="34" y="1120" width="3051" height="180" fill="#eef7f1" stroke="#b9dcc4"/>
+<text x="44" y="1144" font-size="15" text-anchor="start" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">cpath.scala</text>
+<text x="44" y="1164" font-size="12" text-anchor="start" fill="#0b7285" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">CtlPath 模块</text>
+<text x="44" y="1182" font-size="11" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">与 dpath 的连线：</text>
+<text x="44" y="1198" font-size="10" text-anchor="start" fill="#8a5a00" font-weight="normal" font-family="DejaVu Sans Mono, monospace">core.scala:29-30</text>
+<text x="44" y="1214" font-size="9" text-anchor="start" fill="#555" font-weight="normal" font-family="DejaVu Sans Mono, monospace">c.io.ctl &lt;&gt; d.io.ctl</text>
+<text x="44" y="1228" font-size="10" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">同一拍的导线</text>
+<text x="44" y="1244" font-size="10" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">信号清单 c:22-46</text>
+<rect x="700" y="1132" width="290" height="156" fill="white" stroke="#0b7285" stroke-width="1.5" rx="3"/>
+<text x="708" y="1152" font-size="13" text-anchor="start" fill="#0b7285" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">译码表 csignals</text>
+<rect x="925.2" y="1139" width="56.800000000000004" height="17" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="929.2" y="1152" font-size="10" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:63-131</text>
+<text x="708" y="1176" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">ListLookup(io.dat.dec_inst, ...)  c:64</text>
+<text x="708" y="1192" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">拆成 cs_br_type, cs_op1_sel,</text>
+<text x="708" y="1208" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">cs_op2_sel, cs_rf_wen, cs_mem_en ...</text>
+<text x="708" y="1224" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">c:130-131</text>
+<rect x="1010" y="1132" width="330" height="156" fill="white" stroke="#0b7285" stroke-width="1.5" rx="3"/>
+<text x="1018" y="1152" font-size="13" text-anchor="start" fill="#0b7285" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">io.ctl 输出（DEC 当拍）</text>
+<rect x="1269.1" y="1139" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1273.1" y="1152" font-size="10" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:253-284</text>
+<text x="1018" y="1176" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">op1_sel, op2_sel → DEC 选择器</text>
+<text x="1018" y="1192" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">alu_fun, wb_sel, rf_wen, mem_val/fcn/typ,</text>
+<text x="1018" y="1208" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">csr_cmd(c:280), br_type → bubble? → exe_reg_ctrl_*</text>
+<rect x="1360" y="1132" width="330" height="156" fill="white" stroke="#0b7285" stroke-width="1.5" rx="3"/>
+<text x="1368" y="1152" font-size="13" text-anchor="start" fill="#0b7285" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">stall 检测</text>
+<rect x="1619.1" y="1139" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1623.1" y="1152" font-size="10" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:157-250</text>
+<text x="1368" y="1176" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.ctl.dec_stall := stall  c:229-231, 253</text>
+<text x="1368" y="1192" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">load-use 或 exe_reg_is_csr</text>
+<text x="1368" y="1208" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.ctl.full_stall  c:248-250, 254</text>
+<text x="1368" y="1224" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">cpath 另存一份 exe/mem/wb_reg_wbaddr c:166-205</text>
+<rect x="1710" y="1132" width="330" height="156" fill="white" stroke="#0b7285" stroke-width="1.5" rx="3"/>
+<text x="1718" y="1152" font-size="13" text-anchor="start" fill="#0b7285" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">分支判断（EX 当拍）</text>
+<rect x="1969.1" y="1139" width="62.900000000000006" height="17" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1973.1" y="1152" font-size="10" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:134-149</text>
+<text x="1718" y="1176" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">ctrl_exe_pc_sel → io.ctl.exe_pc_sel  c:255</text>
+<text x="1718" y="1192" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">ifkill  c:148  → io.ctl.if_kill</text>
+<text x="1718" y="1208" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">deckill c:149  → io.ctl.dec_kill</text>
+<text x="1718" y="1224" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">pipeline_kill 优先 → PC_EXC  c:135</text>
+<rect x="2060" y="1132" width="380" height="156" fill="white" stroke="#0b7285" stroke-width="1.5" rx="3"/>
+<text x="2068" y="1152" font-size="13" text-anchor="start" fill="#0b7285" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">异常</text>
+<rect x="2314.2" y="1139" width="117.79999999999997" height="17" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="2318.2" y="1152" font-size="10" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:151-153, 270-275</text>
+<text x="2068" y="1176" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.ctl.pipeline_kill := csr_eret</text>
+<text x="2068" y="1192" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">  || mem_exception || csr_interrupt  c:153</text>
+<text x="2068" y="1208" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">io.ctl.mem_exception  c:270</text>
+<text x="2068" y="1224" font-size="10" text-anchor="start" fill="#333" font-weight="normal" font-family="DejaVu Sans Mono, monospace">（检测在 MEM，见 csr 方框）</text>
+<polyline points="1875,1288 1875,1314 24,1314 24,160 125,160 125,209" fill="none" stroke="white" stroke-width="7.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1875,1288 1875,1314 24,1314 24,160 125,160 125,209" fill="none" stroke="#1b8a3a" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<rect x="397" y="1308" width="344.90000000000003" height="15" fill="white"/>
+<text x="400" y="1318" font-size="10" text-anchor="start" fill="#1b8a3a" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.ctl.exe_pc_sel  (c:255) → Next-PC mux 的选择端 (d:163)</text>
+<rect x="147" y="97" width="334.78999999999985" height="16" fill="white"/>
+<text x="150" y="108" font-size="11" text-anchor="start" fill="#1f5fbf" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exception_target := csr.io.evec  d:437  -&gt; PC_EXC</text>
+<rect x="697" y="115" width="408.5999999999996" height="16" fill="white"/>
+<text x="700" y="126" font-size="11" text-anchor="start" fill="#1f5fbf" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_jump_reg_target := exe_adder_out &amp; ~1  d:383  -&gt; PC_JALR</text>
+<rect x="697" y="133" width="495.82999999999936" height="16" fill="white"/>
+<text x="700" y="144" font-size="11" text-anchor="start" fill="#1f5fbf" font-weight="bold" font-family="DejaVu Sans Mono, monospace">exe_brjmp_target := exe_reg_pc + exe_reg_op2_data  d:381-382  -&gt; PC_BRJMP</text>
+<rect x="147" y="153" width="332.03999999999996" height="16" fill="white"/>
+<text x="150" y="164" font-size="11" text-anchor="start" fill="#1b8a3a" font-weight="bold" font-family="DejaVu Sans Mono, monospace">io.ctl.exe_pc_sel（来自 cpath 分支判断，经左侧绕上来）</text>
+<rect x="1197" y="181" width="153.61999999999995" height="16" fill="white"/>
+<text x="1200" y="192" font-size="11" text-anchor="start" fill="#e07000" font-weight="bold" font-family="DejaVu Sans Mono, monospace">EX bypass: exe_alu_out</text>
+<rect x="1947" y="199" width="153.61999999999995" height="16" fill="white"/>
+<text x="1950" y="210" font-size="11" text-anchor="start" fill="#e07000" font-weight="bold" font-family="DejaVu Sans Mono, monospace">MEM bypass: mem_wbdata</text>
+<rect x="2637" y="217" width="167.03999999999996" height="16" fill="white"/>
+<text x="2640" y="228" font-size="11" text-anchor="start" fill="#e07000" font-weight="bold" font-family="DejaVu Sans Mono, monospace">WB bypass: wb_reg_wbdata</text>
+<circle cx="282" cy="290" r="4.2" fill="#222222"/>
+<circle cx="282" cy="380" r="4.2" fill="#222222"/>
+<circle cx="762" cy="360" r="4.2" fill="#222222"/>
+<circle cx="762" cy="420" r="4.2" fill="#222222"/>
+<circle cx="762" cy="520" r="4.2" fill="#222222"/>
+<circle cx="1085" cy="870" r="4.2" fill="#222222"/>
+<circle cx="995" cy="430" r="4.2" fill="#222222"/>
+<circle cx="1140" cy="338" r="4.2" fill="#e07000"/>
+<circle cx="1140" cy="500" r="4.2" fill="#e07000"/>
+<circle cx="1158" cy="363" r="4.2" fill="#e07000"/>
+<circle cx="1158" cy="525" r="4.2" fill="#e07000"/>
+<circle cx="1176" cy="388" r="4.2" fill="#e07000"/>
+<circle cx="1176" cy="550" r="4.2" fill="#e07000"/>
+<circle cx="762" cy="905" r="4.2" fill="#222222"/>
+<circle cx="762" cy="940" r="4.2" fill="#222222"/>
+<circle cx="1905" cy="440" r="4.2" fill="#e07000"/>
+<circle cx="1580" cy="550" r="4.2" fill="#222222"/>
+<circle cx="1730" cy="870" r="4.2" fill="#222222"/>
+<circle cx="1545" cy="360" r="4.2" fill="#222222"/>
+<circle cx="1560" cy="710" r="4.2" fill="#222222"/>
+<circle cx="1690" cy="975" r="4.2" fill="#1b8a3a"/>
+<circle cx="1880" cy="870" r="4.2" fill="#222222"/>
+<circle cx="2205" cy="470" r="4.2" fill="#222222"/>
+<circle cx="2369" cy="975" r="4.2" fill="#1b8a3a"/>
+<circle cx="2590" cy="470" r="4.2" fill="#e07000"/>
+<circle cx="2780" cy="470" r="4.2" fill="#e07000"/>
+<text x="15" y="1356" font-size="14" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">图例</text>
+<polyline points="70,1351 120,1351" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="70,1351 120,1351" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arr-222222)" stroke-linejoin="round"/>
+<text x="130" y="1356" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">数据</text>
+<polyline points="370,1351 420,1351" fill="none" stroke="white" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="370,1351 420,1351" fill="none" stroke="#1b8a3a" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-1b8a3a)" stroke-linejoin="round"/>
+<text x="430" y="1356" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">控制（io.ctl / io.dat）</text>
+<polyline points="670,1351 720,1351" fill="none" stroke="white" stroke-width="8.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="670,1351 720,1351" fill="none" stroke="#e07000" stroke-width="2.4" marker-end="url(#arr-e07000)" stroke-linejoin="round"/>
+<text x="730" y="1356" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">旁路：回到 DEC 的 3 个选择器</text>
+<polyline points="970,1351 1020,1351" fill="none" stroke="white" stroke-width="8.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="970,1351 1020,1351" fill="none" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#arr-1f5fbf)" stroke-linejoin="round"/>
+<text x="1030" y="1356" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">PC 重定向目标：回到 IF</text>
+<rect x="1300" y="1343" width="26.299999999999997" height="17" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="1304" y="1356" font-size="10" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:N</text>
+<rect x="1332.3" y="1343" width="26.299999999999997" height="17" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1336.3" y="1356" font-size="10" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:N</text>
+<rect x="1364.6" y="1343" width="99.49999999999999" height="17" rx="3" fill="white" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="1368.6" y="1356" font-size="10" fill="#8a5a00" font-weight="bold" font-family="DejaVu Sans Mono, monospace">regfile.scala:N</text>
+<text x="1474.1" y="1356" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">= 该文件第 N 行。黑体等宽字 = Scala 里的变量名，可以直接 grep。选择器输入从上到下 = MuxCase 里的顺序，最下面一路是默认值。实心圆点 = 相连。</text>
+<text x="15" y="1398" font-size="16" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">dpath.scala 按位置查</text>
+<rect x="15" y="1412" width="66.56" height="19" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="19" y="1427" font-size="12" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:65-118</text>
+<text x="220" y="1426" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">全部流水线寄存器的声明（Reg / RegInit），按级分组</text>
+<rect x="15" y="1438" width="73.88" height="19" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="19" y="1453" font-size="12" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:121-205</text>
+<text x="220" y="1452" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">IF：取指缓冲、if_reg_pc 更新、Next-PC 选择器、dec_reg_* 赋值</text>
+<rect x="15" y="1464" width="73.88" height="19" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="19" y="1479" font-size="12" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:209-353</text>
+<text x="220" y="1478" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">DEC：取字段、regfile 读口、立即数、3 个旁路选择器、exe_reg_* 赋值（含 bubble）</text>
+<rect x="15" y="1490" width="73.88" height="19" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="19" y="1505" font-size="12" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:355-421</text>
+<text x="220" y="1504" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">EXE：ALU、跳转目标、misaligned 检查、mem_reg_* 赋值</text>
+<rect x="15" y="1516" width="73.88" height="19" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="19" y="1531" font-size="12" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:423-478</text>
+<text x="220" y="1530" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">MEM：CSRFile、中断沿检测、数据 misaligned、WB 选择器 mem_wbdata</text>
+<rect x="15" y="1542" width="73.88" height="19" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="19" y="1557" font-size="12" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:481-494</text>
+<text x="220" y="1556" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">WB：wb_reg_* 赋值</text>
+<rect x="15" y="1568" width="73.88" height="19" rx="3" fill="white" stroke="#6a3fb0" stroke-width="1.2"/>
+<text x="19" y="1583" font-size="12" fill="#6a3fb0" font-weight="bold" font-family="DejaVu Sans Mono, monospace">d:499-516</text>
+<text x="220" y="1582" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">送给 cpath 的 io.dat.*，以及 io.dmem 请求</text>
+<text x="1065" y="1398" font-size="16" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">cpath.scala 与其他文件</text>
+<rect x="1065" y="1412" width="59.24" height="19" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1069" y="1427" font-size="12" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:22-46</text>
+<text x="1270" y="1426" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">CtlToDatIo：cpath 送给 dpath 的全部控制信号</text>
+<rect x="1065" y="1438" width="66.56" height="19" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1069" y="1453" font-size="12" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:63-131</text>
+<text x="1270" y="1452" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">译码表 ListLookup 和 cs_* 拆分</text>
+<rect x="1065" y="1464" width="73.88" height="19" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1069" y="1479" font-size="12" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:134-155</text>
+<text x="1270" y="1478" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">分支判断、if_kill / dec_kill、pipeline_kill</text>
+<rect x="1065" y="1490" width="73.88" height="19" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1069" y="1505" font-size="12" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:157-254</text>
+<text x="1270" y="1504" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">stall（load-use、CSR）与 full_stall（D$ 未命中）</text>
+<rect x="1065" y="1516" width="73.88" height="19" rx="3" fill="white" stroke="#0b7285" stroke-width="1.2"/>
+<text x="1069" y="1531" font-size="12" fill="#0b7285" font-weight="bold" font-family="DejaVu Sans Mono, monospace">c:253-284</text>
+<text x="1270" y="1530" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">io.ctl.* 赋值</text>
+<rect x="1065" y="1542" width="125.11999999999995" height="19" rx="3" fill="white" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="1069" y="1557" font-size="12" fill="#8a5a00" font-weight="bold" font-family="DejaVu Sans Mono, monospace">core.scala:29-30</text>
+<text x="1270" y="1556" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">cpath 与 dpath 的 io.ctl / io.dat 连线</text>
+<rect x="1065" y="1568" width="154.39999999999992" height="19" rx="3" fill="white" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="1069" y="1583" font-size="12" fill="#8a5a00" font-weight="bold" font-family="DejaVu Sans Mono, monospace">memory.scala:193-195</text>
+<text x="1270" y="1582" font-size="14" text-anchor="start" fill="#222" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">common/：数据口写使能 dport_wen</text>
+<text x="2130" y="1398" font-size="16" text-anchor="start" fill="#222" font-weight="bold" font-family="Noto Sans CJK SC, sans-serif">证据边界</text>
+<text x="2130" y="1426" font-size="14" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">行号按 2026-12-01 当前源码核对；源码改动后行号会漂移。</text>
+<text x="2130" y="1452" font-size="14" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">这是读代码画的图，不是新的仿真结果。</text>
+<text x="2130" y="1478" font-size="14" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">只画 USE_FULL_BYPASSING = true（consts.scala:21）；</text>
+<text x="2130" y="1504" font-size="14" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">关掉时 d:291-300 的选择器没有旁路，cpath 改用 c:233-245 停顿。</text>
+<text x="2130" y="1530" font-size="14" text-anchor="start" fill="#555" font-weight="normal" font-family="Noto Sans CJK SC, sans-serif">imem 取指、CSR 内部、调试端口没有展开。</text>
+</svg>

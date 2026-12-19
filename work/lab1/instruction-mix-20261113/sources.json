@@ -1,0 +1,47 @@
+[
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor1StageConfig/dhrystone.out",
+    "sha256": "c5068a2b1cb616f010bdb5cf886556eaee6539ac6685a3233e5e40b7f885540d",
+    "mtime": "2026-11-13T17:42:01.925693+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor1StageConfig/median.out",
+    "sha256": "9194b1ebbf3d2ad7e36109a461a24ff3fb1b3d9ea6908127e953daac21d87542",
+    "mtime": "2026-11-13T17:23:46.937801+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor1StageConfig/multiply.out",
+    "sha256": "2416280ad78e7d4ea741a038ad67fae92e389afcb833386f9df5f46400a04c88",
+    "mtime": "2026-11-13T17:24:19.978445+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor1StageConfig/qsort.out",
+    "sha256": "737cc0ac69d76ca60fc2e65a9c9ccd03d3d0836a7a2f9b22b369df1fbb5b1e83",
+    "mtime": "2026-11-13T17:25:45.221520+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor1StageConfig/rsort.out",
+    "sha256": "4abca84a5d8277c1aa64f983b6232ecfd6ec1047b8791801b1685fbf713f9e23",
+    "mtime": "2026-11-13T17:27:48.225176+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor1StageConfig/towers.out",
+    "sha256": "816df0315866356e7423e487f772188320a8a12c2e37b1512372010ba470b209",
+    "mtime": "2026-11-13T17:54:22.625835+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor1StageConfig/vvadd.out",
+    "sha256": "3159421e5de40c841281b9176bc8ff8fc1ca78b452aa5aeaba56327304637e9f",
+    "mtime": "2026-11-13T17:48:28.430534+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/generators/riscv-sodor/scripts/tracer.py",
+    "sha256": "3cd8ba04f0d090754619736f02336f68cbb8254546d53c0d4ef2d526b32808b2",
+    "mtime": "2026-10-21T22:55:01.916865+08:00"
+  },
+  {
+    "path": "chipyard-cs152-sp23/generators/riscv-sodor/scripts/instructions.py",
+    "sha256": "33d708cfa8c514ff07340fe1bb4bd8b13909ec1a8dbc0cd2e5be19324b5bf0b2",
+    "mtime": "2023-12-10T17:13:19.414318+08:00"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/dhrystone.log",
+    "sha256": "bdb900ba4e0d6fb69ebd1fafb3f157ba01434777902aac1e1f78fcff6b9914a6",
+    "mtime_ns": 1794666739012437724
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/dhrystone.out",
+    "sha256": "8912d93f37b7bc2bf5f60abd0e3a61cf66eb8a8b2d188b25a1a19631dd46fe67",
+    "mtime_ns": 1794666739012437724
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/median.log",
+    "sha256": "8707c180c74a8a62880915654181a00b2860477f7645cf0f51858e028d168996",
+    "mtime_ns": 1794666314278476527
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/median.out",
+    "sha256": "650f48f0cb77bf4f2ac7b880c79ae00c7313e3952877008f0943dc1bcaee2244",
+    "mtime_ns": 1794666314277476565
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/multiply.log",
+    "sha256": "d589b323d10f4f8b83a07e53b967156906afc806770c3ad6ca63570330344340",
+    "mtime_ns": 1794666345560294609
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/multiply.out",
+    "sha256": "537065a3c827b33ea665bacb6a67cbad95325cbdcefec085e79d6c25fc68b3ee",
+    "mtime_ns": 1794666345559294646
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/qsort.log",
+    "sha256": "110f86c343c386c208d9254611f2f255456b1fea44a533e3431f9ed8a10e3c5e",
+    "mtime_ns": 1794666446657761855
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/qsort.out",
+    "sha256": "89ff30e837807f295dab80e7419df9546a6144bfc4ab07084568fc7757e4bb55",
+    "mtime_ns": 1794666446655761922
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/rsort.log",
+    "sha256": "447e311a374c225a12051c5c8c0eb6718f5d1068a122432331c2dc772111d73b",
+    "mtime_ns": 1794666616606637936
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/rsort.out",
+    "sha256": "c499a479c3031a938aa7a2fa2a583a56f2d2e6ec1071325889b42610e7bc55f1",
+    "mtime_ns": 1794666616605637964
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/towers.log",
+    "sha256": "5acfa59fc813fda861b9eff5786f163d7fd57b6555b2209c1c17cf9397447949",
+    "mtime_ns": 1794666761018897682
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/towers.out",
+    "sha256": "b74b320e3d1d04cdf537bb684713231518296f28fc568c659ec4084c28568baa",
+    "mtime_ns": 1794666761018897682
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/vvadd.log",
+    "sha256": "7a6de0ffe3c0373a152ce8e1de702125c97f0a586b7367e11091a1fb5665a51f",
+    "mtime_ns": 1794666640787977217
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/output/chipyard.TestHarness.Sodor5StageConfig/vvadd.out",
+    "sha256": "f1f2f476f3c980955be22735b415f9b9ef0948d632613c8f9f30a068fac4214e",
+    "mtime_ns": 1794666640786977244
+  }
+]

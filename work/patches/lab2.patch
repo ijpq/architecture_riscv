@@ -1,0 +1,72 @@
+--- a/lab/directed/transpose.c
++++ b/lab/directed/transpose.c
+@@ -1,41 +1,48 @@
+-#include <assert.h>
+ #include "dataset.h"
+ #include "hpm.h"
++#include <assert.h>
+ 
+ /* Only once your code passes the self-check, remove VERIFY to skip
+    verification for shorter simulations */
+ #define VERIFY
+ 
+-void __attribute__ ((noinline)) transpose(mat_nxm_t dst, const mat_mxn_t src)
+-{
+-    size_t i, j;
+-    for (i = 0; i < MAT_M; i++) {
+-        for (j = 0; j < MAT_N; j++) {
+-            dst[j][i] = src[i][j];
++void __attribute__((noinline)) transpose(mat_nxm_t dst, const mat_mxn_t src) {
++  size_t i, j, B = 8;
++  size_t nr_block_i = (MAT_M + B - 1) / B, nr_block_j = (MAT_N + B - 1) / B;
++  for (int block_i_idx = 0; block_i_idx < nr_block_i; block_i_idx++) {
++    for (int block_j_idx = 0; block_j_idx < nr_block_j; block_j_idx++) {
++      for (j = 0; j < B && block_j_idx * B + j < MAT_N; j += 2) {
++        for (i = 0; i < B && block_i_idx * B + i < MAT_M; i++) {
++          dst[block_j_idx * B + j][block_i_idx * B + i] =
++              src[block_i_idx * B + i][block_j_idx * B + j];
++          if (block_j_idx * B + j + 1 < MAT_N && j + 1 < B)
++            dst[block_j_idx * B + j + 1][block_i_idx * B + i] =
++                src[block_i_idx * B + i][block_j_idx * B + j + 1];
+         }
++      }
+     }
++  }
+ }
+ 
+-int main(void)
+-{
+-    size_t i, j;
++int main(void) {
++  size_t i, j;
+ 
+-    /* Enable performance counters */
+-    hpm_init();
++  /* Enable performance counters */
++  hpm_init();
+ 
+-    transpose(test_dst, test_src);
++  transpose(test_dst, test_src);
+ 
+-    /* Print performance counter data */
+-    hpm_print();
++  /* Print performance counter data */
++  hpm_print();
+ 
+ #ifdef VERIFY
+-    /* Verify result */
+-    for (i = 0; i < MAT_M; i++) {
+-        for  (j = 0; j < MAT_N; j++) {
+-            assert(test_dst[j][i] == test_src[i][j]);
+-        }
++  /* Verify result */
++  for (i = 0; i < MAT_M; i++) {
++    for (j = 0; j < MAT_N; j++) {
++      assert(test_dst[j][i] == test_src[i][j]);
+     }
++  }
+ #endif
+ 
+-    return 0;
++  return 0;
+ }

@@ -14,3 +14,7 @@ __pycache__/
 
 # Dependencies for the optional Notion note sync bridge.
 /scripts/notion-sync/node_modules/
+
+# macOS Finder metadata created while editing through the shared directory.
+.DS_Store
+._.DS_Store

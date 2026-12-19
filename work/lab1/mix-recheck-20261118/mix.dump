@@ -1,0 +1,694 @@
+
+mix.riscv:     file format elf32-littleriscv
+
+
+Disassembly of section .text.init:
+
+80000000 <_start>:
+80000000:	00000093          	li	ra,0
+80000004:	00000113          	li	sp,0
+80000008:	00000193          	li	gp,0
+8000000c:	00000213          	li	tp,0
+80000010:	00000293          	li	t0,0
+80000014:	00000313          	li	t1,0
+80000018:	00000393          	li	t2,0
+8000001c:	00000413          	li	s0,0
+80000020:	00000493          	li	s1,0
+80000024:	00000513          	li	a0,0
+80000028:	00000593          	li	a1,0
+8000002c:	00000613          	li	a2,0
+80000030:	00000693          	li	a3,0
+80000034:	00000713          	li	a4,0
+80000038:	00000793          	li	a5,0
+8000003c:	00000813          	li	a6,0
+80000040:	00000893          	li	a7,0
+80000044:	00000913          	li	s2,0
+80000048:	00000993          	li	s3,0
+8000004c:	00000a13          	li	s4,0
+80000050:	00000a93          	li	s5,0
+80000054:	00000b13          	li	s6,0
+80000058:	00000b93          	li	s7,0
+8000005c:	00000c13          	li	s8,0
+80000060:	00000c93          	li	s9,0
+80000064:	00000d13          	li	s10,0
+80000068:	00000d93          	li	s11,0
+8000006c:	00000e13          	li	t3,0
+80000070:	00000e93          	li	t4,0
+80000074:	00000f13          	li	t5,0
+80000078:	00000f93          	li	t6,0
+8000007c:	0001e2b7          	lui	t0,0x1e
+80000080:	3002a073          	csrs	mstatus,t0
+80000084:	00100293          	li	t0,1
+80000088:	01f29293          	slli	t0,t0,0x1f
+8000008c:	0002ca63          	bltz	t0,800000a0 <_start+0xa0>
+80000090:	00100513          	li	a0,1
+80000094:	00001297          	auipc	t0,0x1
+80000098:	f6a2a623          	sw	a0,-148(t0) # 80001000 <tohost>
+8000009c:	ff5ff06f          	j	80000090 <_start+0x90>
+800000a0:	00000297          	auipc	t0,0x0
+800000a4:	05828293          	addi	t0,t0,88 # 800000f8 <trap_entry>
+800000a8:	30529073          	csrw	mtvec,t0
+800000ac:	00002197          	auipc	gp,0x2
+800000b0:	80418193          	addi	gp,gp,-2044 # 800018b0 <__global_pointer$>
+800000b4:	00001217          	auipc	tp,0x1
+800000b8:	03b20213          	addi	tp,tp,59 # 800010ef <_end+0x3f>
+800000bc:	fc027213          	andi	tp,tp,-64
+800000c0:	f1402573          	csrr	a0,mhartid
+800000c4:	00100593          	li	a1,1
+800000c8:	00b57063          	bgeu	a0,a1,800000c8 <_start+0xc8>
+800000cc:	01151613          	slli	a2,a0,0x11
+800000d0:	00c20233          	add	tp,tp,a2
+800000d4:	00150113          	addi	sp,a0,1
+800000d8:	01111113          	slli	sp,sp,0x11
+800000dc:	00410133          	add	sp,sp,tp
+800000e0:	769000ef          	jal	ra,80001048 <main>
+
+800000e4 <exit>:
+800000e4:	00151513          	slli	a0,a0,0x1
+800000e8:	00156513          	ori	a0,a0,1
+800000ec:	00001297          	auipc	t0,0x1
+800000f0:	f0a2aa23          	sw	a0,-236(t0) # 80001000 <tohost>
+800000f4:	ff9ff06f          	j	800000ec <exit+0x8>
+
+800000f8 <trap_entry>:
+800000f8:	34202573          	csrr	a0,mcause
+800000fc:	fe9ff06f          	j	800000e4 <exit>
+
+Disassembly of section .tohost:
+
+80001000 <tohost>:
+	...
+
+80001040 <fromhost>:
+	...
+
+Disassembly of section .text:
+
+80001048 <main>:
+80001048:	fe010113          	addi	sp,sp,-32
+8000104c:	00812e23          	sw	s0,28(sp)
+80001050:	02010413          	addi	s0,sp,32
+80001054:	fe042623          	sw	zero,-20(s0)
+80001058:	0380006f          	j	80001090 <main+0x48>
+8000105c:	fe042423          	sw	zero,-24(s0)
+80001060:	fec42783          	lw	a5,-20(s0)
+80001064:	0017f793          	andi	a5,a5,1
+80001068:	00079863          	bnez	a5,80001078 <main+0x30>
+8000106c:	fe842783          	lw	a5,-24(s0)
+80001070:	00178793          	addi	a5,a5,1
+80001074:	00c0006f          	j	80001080 <main+0x38>
+80001078:	fe842783          	lw	a5,-24(s0)
+8000107c:	00278793          	addi	a5,a5,2
+80001080:	fef42423          	sw	a5,-24(s0)
+80001084:	fec42783          	lw	a5,-20(s0)
+80001088:	00178793          	addi	a5,a5,1
+8000108c:	fef42623          	sw	a5,-20(s0)
+80001090:	fec42703          	lw	a4,-20(s0)
+80001094:	3e700793          	li	a5,999
+80001098:	fce7d2e3          	bge	a5,a4,8000105c <main+0x14>
+8000109c:	00000793          	li	a5,0
+800010a0:	00078513          	mv	a0,a5
+800010a4:	01c12403          	lw	s0,28(sp)
+800010a8:	02010113          	addi	sp,sp,32
+800010ac:	00008067          	ret
+
+Disassembly of section .debug_info:
+
+00000000 <.debug_info>:
+   0:	0071                	.2byte	0x71
+   2:	0000                	.2byte	0x0
+   4:	0005                	.2byte	0x5
+   6:	0401                	.2byte	0x401
+   8:	0000                	.2byte	0x0
+   a:	0000                	.2byte	0x0
+   c:	00000003          	lb	zero,0(zero) # 0 <_start-0x80000000>
+  10:	0c00                	.2byte	0xc00
+  12:	0000                	.2byte	0x0
+  14:	0000                	.2byte	0x0
+  16:	0006                	.2byte	0x6
+  18:	0000                	.2byte	0x0
+  1a:	1048                	.2byte	0x1048
+  1c:	8000                	.2byte	0x8000
+  1e:	0068                	.2byte	0x68
+  20:	0000                	.2byte	0x0
+  22:	0000                	.2byte	0x0
+  24:	0000                	.2byte	0x0
+  26:	7904                	.2byte	0x7904
+  28:	0000                	.2byte	0x0
+  2a:	0100                	.2byte	0x100
+  2c:	0501                	.2byte	0x501
+  2e:	006d                	.2byte	0x6d
+  30:	0000                	.2byte	0x0
+  32:	1048                	.2byte	0x1048
+  34:	8000                	.2byte	0x8000
+  36:	0068                	.2byte	0x68
+  38:	0000                	.2byte	0x0
+  3a:	9c01                	.2byte	0x9c01
+  3c:	006d                	.2byte	0x6d
+  3e:	0000                	.2byte	0x0
+  40:	5401                	.2byte	0x5401
+  42:	0010                	.2byte	0x10
+  44:	4880                	.2byte	0x4880
+  46:	0000                	.2byte	0x0
+  48:	0200                	.2byte	0x200
+  4a:	0078                	.2byte	0x78
+  4c:	006d0e03          	lb	t3,6(s10)
+  50:	0000                	.2byte	0x0
+  52:	9102                	.2byte	0x9102
+  54:	016c                	.2byte	0x16c
+  56:	105c                	.2byte	0x105c
+  58:	8000                	.2byte	0x8000
+  5a:	0028                	.2byte	0x28
+  5c:	0000                	.2byte	0x0
+  5e:	7902                	.2byte	0x7902
+  60:	0500                	.2byte	0x500
+  62:	6d0d                	.2byte	0x6d0d
+  64:	0000                	.2byte	0x0
+  66:	0200                	.2byte	0x200
+  68:	6891                	.2byte	0x6891
+  6a:	0000                	.2byte	0x0
+  6c:	0500                	.2byte	0x500
+  6e:	0504                	.2byte	0x504
+  70:	6e69                	.2byte	0x6e69
+  72:	0074                	.2byte	0x74
+  74:	2100                	.2byte	0x2100
+  76:	0000                	.2byte	0x0
+  78:	0500                	.2byte	0x500
+  7a:	0100                	.2byte	0x100
+  7c:	5704                	.2byte	0x5704
+  7e:	0000                	.2byte	0x0
+  80:	0100                	.2byte	0x100
+  82:	00b8                	.2byte	0xb8
+  84:	0000                	.2byte	0x0
+  86:	0000                	.2byte	0x0
+  88:	8000                	.2byte	0x8000
+  8a:	0288                	.2byte	0x288
+  8c:	007e                	.2byte	0x7e
+  8e:	0000                	.2byte	0x0
+  90:	0084                	.2byte	0x84
+  92:	0000                	.2byte	0x0
+  94:	00d5                	.2byte	0xd5
+  96:	0000                	.2byte	0x0
+  98:	8001                	.2byte	0x8001
+
+Disassembly of section .debug_abbrev:
+
+00000000 <.debug_abbrev>:
+   0:	0b01                	.2byte	0xb01
+   2:	1101                	.2byte	0x1101
+   4:	1201                	.2byte	0x1201
+   6:	0006                	.2byte	0x6
+   8:	0200                	.2byte	0x200
+   a:	0034                	.2byte	0x34
+   c:	213a0803          	lb	a6,531(s4)
+  10:	3b01                	.2byte	0x3b01
+  12:	490b390b          	.4byte	0x490b390b
+  16:	00180213          	addi	tp,a6,1
+  1a:	0300                	.2byte	0x300
+  1c:	0111                	.2byte	0x111
+  1e:	0e25                	.2byte	0xe25
+  20:	1f030b13          	addi	s6,t1,496
+  24:	01111f1b          	.4byte	0x1111f1b
+  28:	0612                	.2byte	0x612
+  2a:	1710                	.2byte	0x1710
+  2c:	0000                	.2byte	0x0
+  2e:	2e04                	.2byte	0x2e04
+  30:	3f01                	.2byte	0x3f01
+  32:	0319                	.2byte	0x319
+  34:	3a0e                	.2byte	0x3a0e
+  36:	390b3b0b          	.4byte	0x390b3b0b
+  3a:	4919270b          	.4byte	0x4919270b
+  3e:	12011113          	.4byte	0x12011113
+  42:	4006                	.2byte	0x4006
+  44:	7a18                	.2byte	0x7a18
+  46:	0119                	.2byte	0x119
+  48:	05000013          	li	zero,80
+  4c:	0024                	.2byte	0x24
+  4e:	0b3e0b0b          	.4byte	0xb3e0b0b
+  52:	00000803          	lb	a6,0(zero) # 0 <_start-0x80000000>
+  56:	0100                	.2byte	0x100
+  58:	0011                	.2byte	0x11
+  5a:	1710                	.2byte	0x1710
+  5c:	0111                	.2byte	0x111
+  5e:	0f12                	.2byte	0xf12
+  60:	0e1b0e03          	lb	t3,225(s6)
+  64:	0e25                	.2byte	0xe25
+  66:	00000513          	li	a0,0
+	...
+
+Disassembly of section .debug_aranges:
+
+00000000 <.debug_aranges>:
+   0:	001c                	.2byte	0x1c
+   2:	0000                	.2byte	0x0
+   4:	0002                	.2byte	0x2
+   6:	0000                	.2byte	0x0
+   8:	0000                	.2byte	0x0
+   a:	0004                	.2byte	0x4
+   c:	0000                	.2byte	0x0
+   e:	0000                	.2byte	0x0
+  10:	1048                	.2byte	0x1048
+  12:	8000                	.2byte	0x8000
+  14:	0068                	.2byte	0x68
+	...
+  1e:	0000                	.2byte	0x0
+  20:	001c                	.2byte	0x1c
+  22:	0000                	.2byte	0x0
+  24:	0002                	.2byte	0x2
+  26:	0075                	.2byte	0x75
+  28:	0000                	.2byte	0x0
+  2a:	0004                	.2byte	0x4
+  2c:	0000                	.2byte	0x0
+  2e:	0000                	.2byte	0x0
+  30:	0000                	.2byte	0x0
+  32:	8000                	.2byte	0x8000
+  34:	0100                	.2byte	0x100
+	...
+
+Disassembly of section .debug_line:
+
+00000000 <.debug_line>:
+   0:	00b4                	.2byte	0xb4
+   2:	0000                	.2byte	0x0
+   4:	0005                	.2byte	0x5
+   6:	0004                	.2byte	0x4
+   8:	002a                	.2byte	0x2a
+   a:	0000                	.2byte	0x0
+   c:	0101                	.2byte	0x101
+   e:	fb01                	.2byte	0xfb01
+  10:	0d0e                	.2byte	0xd0e
+  12:	0100                	.2byte	0x100
+  14:	0101                	.2byte	0x101
+  16:	0001                	.2byte	0x1
+  18:	0000                	.2byte	0x0
+  1a:	0001                	.2byte	0x1
+  1c:	0100                	.2byte	0x100
+  1e:	0101                	.2byte	0x101
+  20:	011f 0006 0000      	.byte	0x1f, 0x01, 0x06, 0x00, 0x00, 0x00
+  26:	0102                	.2byte	0x102
+  28:	021f 020f 0000      	.byte	0x1f, 0x02, 0x0f, 0x02, 0x00, 0x00
+	...
+  36:	0105                	.2byte	0x105
+  38:	0500                	.2byte	0x500
+  3a:	4802                	.2byte	0x4802
+  3c:	0010                	.2byte	0x10
+  3e:	1380                	.2byte	0x1380
+  40:	0e05                	.2byte	0xe05
+  42:	0c090103          	lb	sp,192(s2)
+  46:	0100                	.2byte	0x100
+  48:	0505                	.2byte	0x505
+  4a:	04090003          	lb	zero,64(s2)
+  4e:	0100                	.2byte	0x100
+  50:	0d05                	.2byte	0xd05
+  52:	04090203          	lb	tp,64(s2)
+  56:	0100                	.2byte	0x100
+  58:	1005                	.2byte	0x1005
+  5a:	04090103          	lb	sp,64(s2)
+  5e:	0100                	.2byte	0x100
+  60:	1f05                	.2byte	0x1f05
+  62:	08090003          	lb	zero,128(s2)
+  66:	0100                	.2byte	0x100
+  68:	0200                	.2byte	0x200
+  6a:	0104                	.2byte	0x104
+  6c:	0306                	.2byte	0x306
+  6e:	0900                	.2byte	0x900
+  70:	0004                	.2byte	0x4
+  72:	0001                	.2byte	0x1
+  74:	0402                	.2byte	0x402
+  76:	0302                	.2byte	0x302
+  78:	0900                	.2byte	0x900
+  7a:	000c                	.2byte	0xc
+  7c:	0501                	.2byte	0x501
+  7e:	0402000b          	.4byte	0x402000b
+  82:	0604                	.2byte	0x604
+  84:	08090003          	lb	zero,128(s2)
+  88:	0100                	.2byte	0x100
+  8a:	1f05                	.2byte	0x1f05
+  8c:	0200                	.2byte	0x200
+  8e:	0404                	.2byte	0x404
+  90:	04097d03          	.4byte	0x4097d03
+  94:	0100                	.2byte	0x100
+  96:	1705                	.2byte	0x1705
+  98:	0200                	.2byte	0x200
+  9a:	0204                	.2byte	0x204
+  9c:	0c090003          	lb	zero,192(s2)
+  a0:	0100                	.2byte	0x100
+  a2:	0c05                	.2byte	0xc05
+  a4:	0c090603          	lb	a2,192(s2)
+  a8:	0100                	.2byte	0x100
+  aa:	0105                	.2byte	0x105
+  ac:	04090103          	lb	sp,64(s2)
+  b0:	0100                	.2byte	0x100
+  b2:	1009                	.2byte	0x1009
+  b4:	0000                	.2byte	0x0
+  b6:	0101                	.2byte	0x101
+  b8:	019e                	.2byte	0x19e
+  ba:	0000                	.2byte	0x0
+  bc:	0005                	.2byte	0x5
+  be:	0004                	.2byte	0x4
+  c0:	002a                	.2byte	0x2a
+  c2:	0000                	.2byte	0x0
+  c4:	0101                	.2byte	0x101
+  c6:	fb01                	.2byte	0xfb01
+  c8:	0d0e                	.2byte	0xd0e
+  ca:	0100                	.2byte	0x100
+  cc:	0101                	.2byte	0x101
+  ce:	0001                	.2byte	0x1
+  d0:	0000                	.2byte	0x0
+  d2:	0001                	.2byte	0x1
+  d4:	0100                	.2byte	0x100
+  d6:	0101                	.2byte	0x101
+  d8:	011f 0006 0000      	.byte	0x1f, 0x01, 0x06, 0x00, 0x00, 0x00
+  de:	0102                	.2byte	0x102
+  e0:	021f 020f 0057      	.byte	0x1f, 0x02, 0x0f, 0x02, 0x57, 0x00
+  e6:	0000                	.2byte	0x0
+  e8:	5700                	.2byte	0x5700
+  ea:	0000                	.2byte	0x0
+  ec:	0000                	.2byte	0x0
+  ee:	0500                	.2byte	0x500
+  f0:	0002                	.2byte	0x2
+  f2:	0000                	.2byte	0x0
+  f4:	0380                	.2byte	0x380
+  f6:	0111                	.2byte	0x111
+  f8:	04090103          	lb	sp,64(s2)
+  fc:	0100                	.2byte	0x100
+  fe:	04090103          	lb	sp,64(s2)
+ 102:	0100                	.2byte	0x100
+ 104:	04090103          	lb	sp,64(s2)
+ 108:	0100                	.2byte	0x100
+ 10a:	04090103          	lb	sp,64(s2)
+ 10e:	0100                	.2byte	0x100
+ 110:	04090103          	lb	sp,64(s2)
+ 114:	0100                	.2byte	0x100
+ 116:	04090103          	lb	sp,64(s2)
+ 11a:	0100                	.2byte	0x100
+ 11c:	04090103          	lb	sp,64(s2)
+ 120:	0100                	.2byte	0x100
+ 122:	04090103          	lb	sp,64(s2)
+ 126:	0100                	.2byte	0x100
+ 128:	04090103          	lb	sp,64(s2)
+ 12c:	0100                	.2byte	0x100
+ 12e:	04090103          	lb	sp,64(s2)
+ 132:	0100                	.2byte	0x100
+ 134:	04090103          	lb	sp,64(s2)
+ 138:	0100                	.2byte	0x100
+ 13a:	04090103          	lb	sp,64(s2)
+ 13e:	0100                	.2byte	0x100
+ 140:	04090103          	lb	sp,64(s2)
+ 144:	0100                	.2byte	0x100
+ 146:	04090103          	lb	sp,64(s2)
+ 14a:	0100                	.2byte	0x100
+ 14c:	04090103          	lb	sp,64(s2)
+ 150:	0100                	.2byte	0x100
+ 152:	04090103          	lb	sp,64(s2)
+ 156:	0100                	.2byte	0x100
+ 158:	04090103          	lb	sp,64(s2)
+ 15c:	0100                	.2byte	0x100
+ 15e:	04090103          	lb	sp,64(s2)
+ 162:	0100                	.2byte	0x100
+ 164:	04090103          	lb	sp,64(s2)
+ 168:	0100                	.2byte	0x100
+ 16a:	04090103          	lb	sp,64(s2)
+ 16e:	0100                	.2byte	0x100
+ 170:	04090103          	lb	sp,64(s2)
+ 174:	0100                	.2byte	0x100
+ 176:	04090103          	lb	sp,64(s2)
+ 17a:	0100                	.2byte	0x100
+ 17c:	04090103          	lb	sp,64(s2)
+ 180:	0100                	.2byte	0x100
+ 182:	04090103          	lb	sp,64(s2)
+ 186:	0100                	.2byte	0x100
+ 188:	04090103          	lb	sp,64(s2)
+ 18c:	0100                	.2byte	0x100
+ 18e:	04090103          	lb	sp,64(s2)
+ 192:	0100                	.2byte	0x100
+ 194:	04090103          	lb	sp,64(s2)
+ 198:	0100                	.2byte	0x100
+ 19a:	04090103          	lb	sp,64(s2)
+ 19e:	0100                	.2byte	0x100
+ 1a0:	04090103          	lb	sp,64(s2)
+ 1a4:	0100                	.2byte	0x100
+ 1a6:	04090103          	lb	sp,64(s2)
+ 1aa:	0100                	.2byte	0x100
+ 1ac:	04090303          	lb	t1,64(s2)
+ 1b0:	0100                	.2byte	0x100
+ 1b2:	04090103          	lb	sp,64(s2)
+ 1b6:	0100                	.2byte	0x100
+ 1b8:	04090303          	lb	t1,64(s2)
+ 1bc:	0100                	.2byte	0x100
+ 1be:	04090103          	lb	sp,64(s2)
+ 1c2:	0100                	.2byte	0x100
+ 1c4:	04090403          	lb	s0,64(s2)
+ 1c8:	0100                	.2byte	0x100
+ 1ca:	04090303          	lb	t1,64(s2)
+ 1ce:	0100                	.2byte	0x100
+ 1d0:	04090103          	lb	sp,64(s2)
+ 1d4:	0100                	.2byte	0x100
+ 1d6:	08090103          	lb	sp,128(s2)
+ 1da:	0100                	.2byte	0x100
+ 1dc:	04092d03          	lw	s10,64(s2)
+ 1e0:	0100                	.2byte	0x100
+ 1e2:	08090103          	lb	sp,128(s2)
+ 1e6:	0100                	.2byte	0x100
+ 1e8:	04090503          	lb	a0,64(s2)
+ 1ec:	0100                	.2byte	0x100
+ 1ee:	08090303          	lb	t1,128(s2)
+ 1f2:	0100                	.2byte	0x100
+ 1f4:	08090103          	lb	sp,128(s2)
+ 1f8:	0100                	.2byte	0x100
+ 1fa:	04090303          	lb	t1,64(s2)
+ 1fe:	0100                	.2byte	0x100
+ 200:	04090203          	lb	tp,64(s2)
+ 204:	0100                	.2byte	0x100
+ 206:	04090103          	lb	sp,64(s2)
+ 20a:	0100                	.2byte	0x100
+ 20c:	04090403          	lb	s0,64(s2)
+ 210:	0100                	.2byte	0x100
+ 212:	04090103          	lb	sp,64(s2)
+ 216:	0100                	.2byte	0x100
+ 218:	04090103          	lb	sp,64(s2)
+ 21c:	0100                	.2byte	0x100
+ 21e:	04090103          	lb	sp,64(s2)
+ 222:	0100                	.2byte	0x100
+ 224:	04090103          	lb	sp,64(s2)
+ 228:	0100                	.2byte	0x100
+ 22a:	04090203          	lb	tp,64(s2)
+ 22e:	0100                	.2byte	0x100
+ 230:	04090303          	lb	t1,64(s2)
+ 234:	0100                	.2byte	0x100
+ 236:	04090103          	lb	sp,64(s2)
+ 23a:	0100                	.2byte	0x100
+ 23c:	04090203          	lb	tp,64(s2)
+ 240:	0100                	.2byte	0x100
+ 242:	08090103          	lb	sp,128(s2)
+ 246:	0100                	.2byte	0x100
+ 248:	04090403          	lb	s0,64(s2)
+ 24c:	0100                	.2byte	0x100
+ 24e:	04090103          	lb	sp,64(s2)
+ 252:	0100                	.2byte	0x100
+ 254:	0409                	.2byte	0x409
+ 256:	0000                	.2byte	0x0
+ 258:	0101                	.2byte	0x101
+
+Disassembly of section .debug_str:
+
+00000000 <.debug_str>:
+   0:	20554e47          	.4byte	0x20554e47
+   4:	20393943          	.4byte	0x20393943
+   8:	3231                	.2byte	0x3231
+   a:	322e                	.2byte	0x322e
+   c:	302e                	.2byte	0x302e
+   e:	2d20                	.2byte	0x2d20
+  10:	616d                	.2byte	0x616d
+  12:	6962                	.2byte	0x6962
+  14:	693d                	.2byte	0x693d
+  16:	706c                	.2byte	0x706c
+  18:	2d203233          	.4byte	0x2d203233
+  1c:	696d                	.2byte	0x696d
+  1e:	732d6173          	csrrsi	sp,0x732,26
+  22:	6570                	.2byte	0x6570
+  24:	2e323d63          	.4byte	0x2e323d63
+  28:	2032                	.2byte	0x2032
+  2a:	6d2d                	.2byte	0x6d2d
+  2c:	646f6d63          	bltu	t5,t1,686 <_start-0x7ffff97a>
+  30:	6c65                	.2byte	0x6c65
+  32:	6d3d                	.2byte	0x6d3d
+  34:	6465                	.2byte	0x6465
+  36:	6e61                	.2byte	0x6e61
+  38:	2079                	.2byte	0x2079
+  3a:	6d2d                	.2byte	0x6d2d
+  3c:	7261                	.2byte	0x7261
+  3e:	723d6863          	bltu	s10,gp,76e <_start-0x7ffff892>
+  42:	3376                	.2byte	0x3376
+  44:	6932                	.2byte	0x6932
+  46:	2d20                	.2byte	0x2d20
+  48:	4f2d2067          	.4byte	0x4f2d2067
+  4c:	2030                	.2byte	0x2030
+  4e:	732d                	.2byte	0x732d
+  50:	6474                	.2byte	0x6474
+  52:	673d                	.2byte	0x673d
+  54:	756e                	.2byte	0x756e
+  56:	3939                	.2byte	0x3939
+  58:	2d20                	.2byte	0x2d20
+  5a:	6e66                	.2byte	0x6e66
+  5c:	6f632d6f          	jal	s10,32752 <_start-0x7ffcd8ae>
+  60:	6d6d                	.2byte	0x6d6d
+  62:	2d206e6f          	jal	t3,6334 <_start-0x7fff9ccc>
+  66:	6e66                	.2byte	0x6e66
+  68:	75622d6f          	jal	s10,227be <_start-0x7ffdd842>
+  6c:	6c69                	.2byte	0x6c69
+  6e:	6974                	.2byte	0x6974
+  70:	2d6e                	.2byte	0x2d6e
+  72:	7270                	.2byte	0x7270
+  74:	6e69                	.2byte	0x6e69
+  76:	6674                	.2byte	0x6674
+  78:	6d00                	.2byte	0x6d00
+  7a:	6961                	.2byte	0x6961
+  7c:	006e                	.2byte	0x6e
+  7e:	2e747263          	bgeu	s0,t2,362 <_start-0x7ffffc9e>
+  82:	682f0053          	.4byte	0x682f0053
+  86:	2f656d6f          	jal	s10,5637c <_start-0x7ffa9c84>
+  8a:	6174                	.2byte	0x6174
+  8c:	676e                	.2byte	0x676e
+  8e:	632f656b          	.4byte	0x632f656b
+  92:	32353173          	csrrc	sp,mhpmevent3,a0
+  96:	6968632f          	.4byte	0x6968632f
+  9a:	7970                	.2byte	0x7970
+  9c:	7261                	.2byte	0x7261
+  9e:	2d64                	.2byte	0x2d64
+  a0:	35317363          	bgeu	sp,s3,3e6 <_start-0x7ffffc1a>
+  a4:	2d32                	.2byte	0x2d32
+  a6:	33327073          	csrci	mhpmevent19,4
+  aa:	6e65672f          	.4byte	0x6e65672f
+  ae:	7265                	.2byte	0x7265
+  b0:	7461                	.2byte	0x7461
+  b2:	2f73726f          	jal	tp,37ba8 <_start-0x7ffc8458>
+  b6:	6972                	.2byte	0x6972
+  b8:	2d766373          	csrrsi	t1,0x2d7,12
+  bc:	6f646f73          	csrrsi	t5,0x6f6,8
+  c0:	2f72                	.2byte	0x2f72
+  c2:	6574                	.2byte	0x6574
+  c4:	632f7473          	csrrci	s0,0x632,30
+  c8:	7375                	.2byte	0x7375
+  ca:	6f74                	.2byte	0x6f74
+  cc:	2d6d                	.2byte	0x2d6d
+  ce:	6d62                	.2byte	0x6d62
+  d0:	7261                	.2byte	0x7261
+  d2:	4700736b          	.4byte	0x4700736b
+  d6:	554e                	.2byte	0x554e
+  d8:	4120                	.2byte	0x4120
+  da:	2e322053          	.4byte	0x2e322053
+  de:	33 38 00            	Address 0x00000000000000de is out of bounds.
+
+
+Disassembly of section .debug_line_str:
+
+00000000 <.debug_line_str>:
+   0:	696d                	.2byte	0x696d
+   2:	2e78                	.2byte	0x2e78
+   4:	682f0063          	beq	t5,sp,684 <_start-0x7ffff97c>
+   8:	2f656d6f          	jal	s10,562fe <_start-0x7ffa9d02>
+   c:	6174                	.2byte	0x6174
+   e:	676e                	.2byte	0x676e
+  10:	632f656b          	.4byte	0x632f656b
+  14:	32353173          	csrrc	sp,mhpmevent3,a0
+  18:	6968632f          	.4byte	0x6968632f
+  1c:	7970                	.2byte	0x7970
+  1e:	7261                	.2byte	0x7261
+  20:	2d64                	.2byte	0x2d64
+  22:	35317363          	bgeu	sp,s3,368 <_start-0x7ffffc98>
+  26:	2d32                	.2byte	0x2d32
+  28:	33327073          	csrci	mhpmevent19,4
+  2c:	6e65672f          	.4byte	0x6e65672f
+  30:	7265                	.2byte	0x7265
+  32:	7461                	.2byte	0x7461
+  34:	2f73726f          	jal	tp,37b2a <_start-0x7ffc84d6>
+  38:	6972                	.2byte	0x6972
+  3a:	2d766373          	csrrsi	t1,0x2d7,12
+  3e:	6f646f73          	csrrsi	t5,0x6f6,8
+  42:	2f72                	.2byte	0x2f72
+  44:	6574                	.2byte	0x6574
+  46:	632f7473          	csrrci	s0,0x632,30
+  4a:	7375                	.2byte	0x7375
+  4c:	6f74                	.2byte	0x6f74
+  4e:	2d6d                	.2byte	0x2d6d
+  50:	6d62                	.2byte	0x6d62
+  52:	7261                	.2byte	0x7261
+  54:	6300736b          	.4byte	0x6300736b
+  58:	7472                	.2byte	0x7472
+  5a:	532e                	.2byte	0x532e
+	...
+
+Disassembly of section .comment:
+
+00000000 <.comment>:
+   0:	3a434347          	.4byte	0x3a434347
+   4:	2820                	.2byte	0x2820
+   6:	5078                	.2byte	0x5078
+   8:	6361                	.2byte	0x6361
+   a:	4e47206b          	.4byte	0x4e47206b
+   e:	2055                	.2byte	0x2055
+  10:	4952                	.2byte	0x4952
+  12:	562d4353          	.4byte	0x562d4353
+  16:	4520                	.2byte	0x4520
+  18:	626d                	.2byte	0x626d
+  1a:	6465                	.2byte	0x6465
+  1c:	6564                	.2byte	0x6564
+  1e:	2064                	.2byte	0x2064
+  20:	20434347          	.4byte	0x20434347
+  24:	3878                	.2byte	0x3878
+  26:	5f36                	.2byte	0x5f36
+  28:	3436                	.2byte	0x3436
+  2a:	2029                	.2byte	0x2029
+  2c:	3231                	.2byte	0x3231
+  2e:	322e                	.2byte	0x322e
+  30:	302e                	.2byte	0x302e
+	...
+
+Disassembly of section .riscv.attributes:
+
+00000000 <.riscv.attributes>:
+   0:	1f41                	.2byte	0x1f41
+   2:	0000                	.2byte	0x0
+   4:	7200                	.2byte	0x7200
+   6:	7369                	.2byte	0x7369
+   8:	01007663          	bgeu	zero,a6,14 <_start-0x7fffffec>
+   c:	0015                	.2byte	0x15
+   e:	0000                	.2byte	0x0
+  10:	1004                	.2byte	0x1004
+  12:	7205                	.2byte	0x7205
+  14:	3376                	.2byte	0x3376
+  16:	6932                	.2byte	0x6932
+  18:	7032                	.2byte	0x7032
+  1a:	0030                	.2byte	0x30
+  1c:	0108                	.2byte	0x108
+  1e:	0b0a                	.2byte	0xb0a
+
+Disassembly of section .debug_frame:
+
+00000000 <.debug_frame>:
+   0:	000c                	.2byte	0xc
+   2:	0000                	.2byte	0x0
+   4:	ffff                	.2byte	0xffff
+   6:	ffff                	.2byte	0xffff
+   8:	7c010003          	lb	zero,1984(sp)
+   c:	0d01                	.2byte	0xd01
+   e:	0002                	.2byte	0x2
+  10:	0020                	.2byte	0x20
+  12:	0000                	.2byte	0x0
+  14:	0000                	.2byte	0x0
+  16:	0000                	.2byte	0x0
+  18:	1048                	.2byte	0x1048
+  1a:	8000                	.2byte	0x8000
+  1c:	0068                	.2byte	0x68
+  1e:	0000                	.2byte	0x0
+  20:	0e44                	.2byte	0xe44
+  22:	4420                	.2byte	0x4420
+  24:	0188                	.2byte	0x188
+  26:	0c44                	.2byte	0xc44
+  28:	0008                	.2byte	0x8
+  2a:	5402                	.2byte	0x5402
+  2c:	0cc8                	.2byte	0xcc8
+  2e:	2002                	.2byte	0x2002
+  30:	0e44                	.2byte	0xe44
+	...

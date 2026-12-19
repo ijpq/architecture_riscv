@@ -1,0 +1,22 @@
+[
+  {
+    "path": "chipyard-cs152-sp23/generators/riscv-sodor/test/custom-bmarks/mix.c",
+    "sha256": "30e0d97d457101f08a181a9ebe6785b0b30caf01c600ceb2940140786eb98d19"
+  },
+  {
+    "path": "chipyard-cs152-sp23/generators/riscv-sodor/test/custom-bmarks/mix.riscv",
+    "sha256": "42210fcc7c625b72cd038bc689724708cc9c8736e32a9c73292f4a3bd589401d"
+  },
+  {
+    "path": "chipyard-cs152-sp23/generators/riscv-sodor/scripts/tracer.py",
+    "sha256": "3f604a0f5815d90502fd6b9221d99ce17c3f6cbbf468d80d3b41e596105f88fe"
+  },
+  {
+    "path": "chipyard-cs152-sp23/generators/riscv-sodor/scripts/instructions.py",
+    "sha256": "e178d9c5c906277a5a92cf8261cace379cc2adfd32b719e10f43ce7baa875ac3"
+  },
+  {
+    "path": "chipyard-cs152-sp23/sims/verilator/simulator-chipyard-Sodor5StageConfig",
+    "sha256": "fedad089820b05658de1bf01cea1e055a835850b3b4dbaa13f350181db19f0fc"
+  }
+]

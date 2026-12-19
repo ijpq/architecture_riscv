@@ -1,69 +1,65 @@
-# CS152 笔记与 Notion 双向同步
+# CS152 个人笔记：Notion 正文与临时缓存
 
-同步对象是 [notes/CS152.md](../notes/CS152.md) 与 [Notion「CS152 学习笔记」](https://app.notion.com/p/4056a691a12d814ebc07c97c6ff28576)。映射记录在 [notes/notion-sync.json](../notes/notion-sync.json)，其中只有文件路径和页面标识，不含凭据。
+从 2026-11-04 起，个人笔记只维护在 [Notion「CS152 学习笔记」](https://app.notion.com/p/4056a691a12d814ebc07c97c6ff28576)及其子页。当前新增的[五级流水线图解与疑问纠正](https://app.notion.com/p/40e6a691a12d8185afc9d2f4f28d7601)包含两张图、问答纠错和矢量附件。
 
-## 同步规则
+仓库只保留[笔记入口与记录规则](../notes/README.md)、[学习进度](../PROGRESS.md)和必要的维护说明。`course/notes/` 是课程导读；作业答案、代码、报告和实验记录也继续保留，不属于待删除的个人笔记缓存。
 
-- 只有仓库笔记变化：更新对应 Notion 页，回读核对成功后记录新基线。
-- 只有 Notion 正文或标题变化：拉回对应 Markdown 文件。
-- 两端都变化：保留冲突快照并停止，合并后内容相同即可接受新基线。
-- 两端都没变化：不写任何笔记内容。
-- 不完整页面、未知富文本或并发检测失败：停止并保留可恢复内容，不猜测转换。
+## 怎样从命令行读写 Notion
 
-同步器处理常用标题、段落、列表、复选框、粗体、行内代码、代码块、日期和仓库链接。Notion 的折叠块、复杂表格等新增富内容可能需要人工转换；相关原始内容会保存在冲突快照中。
-
-`PROGRESS.md` 和 README 是学习摘要，由每次学习维护时同步更新；后台同步不推断新的完成状态。自动同步写入本地仓库工作区，Git 提交和推送按正常学习工作流进行。
-
-## 当前 PC
-
-用户级 `cs152-notion-sync.timer` 每五分钟检查一次。连接复用本机已授权的 Codex Notion MCP，不另存 Notion token，也不发送模型请求。
-
-后台同步需要本机有正在运行、已启用 Notion MCP 的 HAPI/Codex 会话。暂时没有运行实例时会跳过，后续定时检查再重试。页面授权撤销、网络不可用或冲突时可查看日志。
+`course/notion_sync.py` 的 `Notion()` 要求本机有一个活动的 HAPI/Codex 会话，否则报 `No authenticated local HAPI/Codex runtime`（2026-12-06 在非 Codex 会话里首次遇到），不能再依赖。改用 [scripts/notion-sync/call.mjs](../scripts/notion-sync/call.mjs)：它临时启动一个本机 `codex app-server`，通过其中已登录的 `notion` MCP 服务调用一个工具，然后退出。前提是 `codex mcp list` 里 `notion` 为 enabled、OAuth 已登录。
 
 ```bash
-systemctl --user status cs152-notion-sync.timer
-systemctl --user list-timers cs152-notion-sync.timer
-journalctl --user -u cs152-notion-sync.service -n 30 --no-pager
+# 读一页（--text 只输出正文）
+echo '{"id":"4056a691-a12d-814e-bc07-c97c6ff28576"}' | node scripts/notion-sync/call.mjs notion-fetch --text
+
+# 局部更新：参数写在仓库外的 JSON 文件里
+node scripts/notion-sync/call.mjs notion-update-page < /tmp/cs152-notion-YYYYMMDD/update.json
 ```
 
-## 手工操作
+`notion-update-page` 的参数形如 `{"page_id": "...", "command": "update_content", "content_updates": [{"old_str": "...", "new_str": "..."}]}`。`old_str` 要从刚读回的正文里原样复制，并且在页面里只出现一次。新建子页用 `notion-create-pages`，参数 `{"parent": {"page_id": "..."}, "allow_async": false, "pages": [{"properties": {"title": "..."}, "content": "..."}]}`。上传图片先调 `notion-create-file-upload`（参数 `{"filename": "..."}`），按返回的 `upload_url`、`upload_headers` 和 `upload_form_field` 做一次 multipart POST，再把响应里 `suggested_markdown` 给出的 `file-upload://` 标识写进正文；这个上传地址只能用一次。
 
-从仓库根目录执行：
+脚本只在 MCP 客户端没能启动时自动重试，这时工具还没被调用。其他失败（包括超时）原样报错：**写操作超时后先读回页面确认，不要直接重发。** 这个脚本于 2026-12-14 用一次读取和一次新建子页验证过，没有单元测试。
+
+常用页面：
+
+| 页面 | ID |
+|---|---|
+| 主页 CS152 学习笔记 | `4056a691-a12d-814e-bc07-c97c6ff28576` |
+| 反复出错清单与回访记录 | `4366a691-a12d-8198-b739-fc1032c54e2e` |
+| Sodor 读代码 | `4256a691-a12d-818e-a0b3-e69937a19d63` |
+| L06 | `4246a691-a12d-817e-9d89-f6f216cf79bc` |
+| L07 | `42e6a691-a12d-81bf-83ee-c52dc3192591` |
+| L08 | `4366a691-a12d-81f1-a02a-d68409e06d98` |
+| Lab2 | `4376a691-a12d-81ec-b895-d7849dda24dd` |
+
+其余子页的链接在主页末尾和 [笔记入口](../notes/README.md)。如果接手者没有可用的 Notion 登录，请学习者把出错清单和当前讲次的页面贴出来，不要在仓库里重建一份正文副本。
+
+## 后续记录流程
+
+0. 学习者先写 3 行收尾（改掉的一个想法、还不确定的一点、下次想先做什么），放在当次记录最前面。教学侧的约定见 [辅导约定](TUTORING.md) 第 5、7 节。
+1. 读取 Notion 当前正文和相关子页，保留已有内容，按真实疑问与纠正过程做局部更新。
+2. 如需临时 Markdown 或绘图源文件，优先放仓库外；不要再建立长期双向正文副本。
+3. 图片及可复用的源文件上传为 Notion 附件，不引用本地路径或临时下载 URL。
+4. 回读保存后的正文，确认没有截断或未知内容；核对标题、章节、旧记录和图片。重要附件可重新下载，比较文件哈希。
+5. 验证成功后删除临时正文缓存，并更新仓库的进度摘要与 Notion 链接。上传或验证失败时保留草稿并说明原因，不提前清理。
+
+学习者提问不等于曾相信错误结论；资料省略、助手讲解错误和个人误解分别记录。讨论、源码核对、行为模型测试、RTL 验证与独立完成也分别记录，详见笔记入口中的规则。
+
+## 本次迁移与旧同步停用
+
+- 迁移前，仓库旧笔记与 Notion 正文经转换比较一致。
+- 主页面原有详细记录完整保留；新增子页正文回读一致，两张 PNG 和矢量源文件 ZIP 下载哈希一致。
+- 已删除原个人笔记正文缓存，活动文档入口改为 Notion。
+- `notes/notion-sync.json` 的 `notes` 列表清空，防止手工执行旧脚本时重新生成缓存。
+- 本机 `cs152-notion-sync.timer` 已停用；服务已停止。旧脚本、测试和服务定义保留，但不再用于日常笔记维护。
+- 退役同步状态及历史冲突快照移到仓库外的 `~/.local/state/cs152/notion-migration-20261104/` 保留备份，不自动同步，不丢弃历史冲突内容。
+
+检查本机停用状态：
 
 ```bash
-# 首次准备本地桥接依赖：
-npm ci --prefix scripts/notion-sync --ignore-scripts --no-audit --no-fund
-
-# 只检查哪一端变化：
-python3 course/notion_sync.py status
-
-# 执行安全双向同步：
-python3 course/notion_sync.py sync
+systemctl --user is-enabled cs152-notion-sync.timer  # disabled
+systemctl --user is-active cs152-notion-sync.timer   # inactive
+systemctl --user is-active cs152-notion-sync.service # inactive
 ```
 
-只有在一台新机器上已经配置并授权 Notion MCP、且两端正文一致时，才执行一次：
-
-```bash
-python3 course/notion_sync.py init
-```
-
-基线和锁在 `.local/notion-sync/`，不提交 Git。用共享文件锁串行化手工与定时同步；更新前再次读取相关内容，以发现同步期间的编辑。它是普通单用户笔记同步，不是 Notion 与本地文件之间的原子事务。
-
-## 冲突处理
-
-先停下同一笔记的编辑，查看 `.local/notion-sync/conflicts/`：
-
-- `local.md`：当时的仓库版本。
-- `notion.md`：可转换时的 Notion Markdown 版本。
-- `notion.raw.md`：Notion 原始内容，包含无法自动转换的富文本。
-
-人工合并并将结果应用到两端，再运行 `sync`。相同内容会被接受为新基线；同步器不提供默认强制覆盖方向。
-
-## 维护与验证
-
-```bash
-python3 -m unittest discover -s course -p 'test_notion_sync.py' -v
-systemctl --user disable --now cs152-notion-sync.timer  # 停用自动检查
-```
-
-用户服务启动脚本的完整路径可通过 `systemctl --user cat cs152-notion-sync.service` 查看。换电脑或移动仓库时重新设置该路径；不复制 OAuth 凭据，应在新机器上重新授权。
+旧的 `course/notion_sync.py`、`scripts/notion-sync/bridge.mjs` 仅保留作历史工具（`call.mjs` 是上面说的当前入口，只做单次调用，不做双向同步）。若以后明确需要重新建立映射，应先检查两端差异和富媒体支持，不能直接恢复旧基线强行覆盖 Notion。

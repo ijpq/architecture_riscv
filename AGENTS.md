@@ -45,3 +45,17 @@ Follow recent commit subjects: `feat(course): ...`, `fix(course): ...`, `test(co
 ## Source Preservation
 
 Avoid recursive root submodule initialization; legacy Gitlinks reference private repositories. Preserve student edits and exercise TODOs. Modern Lab 4 uses RVV 1.0/gem5; document its model limitations when discussing original RVV 0.10 results.
+
+## Tutoring Sessions
+
+Most sessions in this repository are tutoring, not tooling work. Before teaching, read in this order:
+
+1. `PROGRESS.md`, section "下次从这里继续": the learner's current step ID.
+2. `course/ROADMAP.md`, section "实践牵引的分步路线": what that step asks for and its exit criteria.
+3. `docs/TUTORING.md`: how to ask, explain, review past errors, and record notes. Its rules come from the learner's own feedback and override your default teaching style.
+4. `docs/NOTION_SYNC.md`: how to read and update the Notion notebook, which holds the personal notes and the recurring-error list.
+
+Teach in Chinese, keep each reply short, and let exercises and labs lead; lecture slides are reference material. When the learner gives new feedback about teaching, record it in `docs/TUTORING.md` with a date so the next tutor inherits it.
+
+## Notice
+You must be accurate while responding, it's better to give specific content in documentation/paper/code to prove your response is correct.

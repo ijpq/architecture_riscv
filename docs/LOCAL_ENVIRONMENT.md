@@ -80,6 +80,25 @@ scripts/cs152-local/cs152 doctor all --lab4 modern
 
 这些修改用于恢复构建和运行，不替换学生要实现的硬件或算法。
 
+## 本机目录保留与清理
+
+2026-11-08 清理旧环境时，按实际依赖保留以下内容：
+
+- `chipyard/.conda-env/`：现用 Verilator、RISC-V 工具链及依赖；虽在旧 Chipyard 目录中，不能随旧环境删除。工具文件不应加入 Git 暂存区，本机已用该子仓库的 `info/exclude` 忽略。
+- `chipyard/toolchains/riscv-tools/riscv-tests/`、`chipyard-cs152-sp23/`、`edu_cs152/`、`lab4-modern/`：课程源码、基准与练习。
+- `.local/tools/`、`.local/src/`、构建结果及运行证据：现用工具与复验依据。
+- `course/originals/sp23/homework/hw01.md`、`work/hw01/`、作业检查脚本、`lab1.report.md`：学生答案、讨论后的微码副本和测试记录。
+
+已退役的 `ARCHIVED/conda/` 与两个环境验证 worktree
+（`.local/course-checkout/`、`.local/course-pristine/`）不再作为运行入口。
+验证副本先完整压缩备份并逐项比较，再删除；旧 Conda 保留包清单。
+本机恢复资料及清理前后检查结果保存在
+`~/.local/state/cs152/cleanup-20261108-205159/`，不属于课程运行依赖。
+`ARCHIVED/` 中的旧课程源码仍保留，避免丢失历史学习资料。
+
+macOS 的 `.DS_Store` 与 `._.DS_Store` 已清除并加入根目录忽略规则；
+本机编辑器配置、会话配置和 NAS 快捷链接仅本地忽略，不删除。
+
 ## 通用流程
 
 ```bash

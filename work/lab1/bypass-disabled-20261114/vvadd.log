@@ -1,0 +1,3 @@
+mcycle = 4222
+minstret = 2418
+[UART] UART0 is here (stdin/stdout).

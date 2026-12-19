@@ -1,0 +1,29 @@
+
+Stats:
+
+CPI          : 1.406
+IPC          : 0.711
+Cycles       : 23012
+Instructions : 16363
+Bubbles      : 6650
+
+Instruction Breakdown:
+% Arithmetic  : 35.886 %
+% Ld/St       : 31.376 %
+% Branch/Jump : 32.017 %
+% Misc.       : 0.721 %
+% non_zero_Offset LD  : 15.009 %
+% non_zero_Offset_ST  : 1.424 %
+
+Instruction Count Summary:
+  Total Instructions          : 16363
+  Total LD/ST Instructions    : 5134
+  Total Arithmetic Instructions: 5872
+  Total Branch/Jump Instructions: 5239
+  Total Misc Instructions     : 118
+
+Load/Store Offset Details:
+  Non-zero Offset Load Count  : 2456
+  Non-zero Offset Store Count : 233
+  % of Non-zero Offset Loads  : 47.84 %
+  % of Non-zero Offset Stores : 4.54 %

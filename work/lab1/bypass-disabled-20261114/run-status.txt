@@ -1,0 +1,7 @@
+median exit=0
+multiply exit=0
+qsort exit=0
+rsort exit=0
+vvadd exit=0
+dhrystone exit=0
+towers exit=0

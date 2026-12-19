@@ -263,7 +263,7 @@ def benchmarks(lab, harts):
                  "src_dir=" + str(source), "XLEN=32", "RISCV_GCC=" + compiler,
                  "RISCV_GCC_OPTS=" + flags,
                  "RISCV_OBJDUMP=" + os.environ["CS152_RV32_OBJDUMP"] + " -d",
-                 "bmarks=median qsort rsort towers vvadd multiply dhrystone spmv", "riscv"],
+                 "bmarks=median qsort rsort towers vvadd multiply dhrystone spmv mix", "riscv"],
                 output, "lab1-rv32-benchmarks")
         custom = root / "generators/riscv-sodor/test/custom-bmarks"
         execute(["make", "-B", "CC=" + compiler + " -march=rv32i -mabi=ilp32 -misa-spec=2.2",

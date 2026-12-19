@@ -10,6 +10,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import platform
 import shutil
 import subprocess
 import tarfile
@@ -64,7 +65,8 @@ def pk_spectre():
 
 
 def multilib():
-    name = f"xpack-riscv-none-elf-gcc-{XPACK_VERSION}-linux-x64.tar.gz"
+    arch = "linux-arm64" if platform.machine().lower() in ("aarch64", "arm64") else "linux-x64"
+    name = f"xpack-riscv-none-elf-gcc-{XPACK_VERSION}-{arch}.tar.gz"
     url = f"https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v{XPACK_VERSION}/{name}"
     downloads = LOCAL / "downloads"
     downloads.mkdir(parents=True, exist_ok=True)
